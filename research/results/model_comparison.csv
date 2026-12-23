@@ -1,0 +1,4 @@
+model,n_profiles,accuracy_4class,precision_meets,recall_meets,f1_meets,unsupported_claim_rate,citation_correctness,avg_latency_ms,avg_follow_up_questions
+Model A (Keyword Baseline),400,0.3,0.3,1.0,0.4615,0.7,0.0,0.002,0.0
+"Model B (RAG-Only, No Rules)",400,0.2,0.2222,0.6667,0.3333,0.7,1.0,22.485,0.0
+Model C (Hybrid JanMitra AI),400,1.0,1.0,1.0,1.0,0.0,1.0,22.037,0.1

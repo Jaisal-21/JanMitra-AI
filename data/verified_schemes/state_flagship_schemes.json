@@ -1,0 +1,1210 @@
+[
+  {
+    "scheme_code": "TN_CM_BREAKFAST",
+    "name": "Chief Minister's Breakfast Scheme (Tamil Nadu)",
+    "name_ta": "முதலமைச்சரின் காலை உணவுத் திட்டம்",
+    "name_hi": "मुख्यमंत्री नाश्ता योजना (तमिलनाडु)",
+    "short_description": "Nutritious morning meals provided on school days for primary school students in Tamil Nadu government schools.",
+    "description": "Tamil Nadu flagship school nutrition initiative providing hot, nutritious breakfasts to students studying in Classes 1 to 5 in government primary schools (and extended eligible aided schools per official orders). Verify current coverage on tn.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "Social Welfare & School Education Department",
+    "target_beneficiaries": ["student"],
+    "categories": ["education", "food-security", "women-and-child-development"],
+    "benefit_type": "service",
+    "financial_benefit_summary": "Free nutritious school breakfast on working days (verify covered schools on tn.gov.in)",
+    "eligibility_summary": "Students enrolled in covered primary classes (Classes 1–5) in Tamil Nadu government and eligible aided schools.",
+    "application_procedure": ["No separate online application needed — enrolled automatically through participating schools"],
+    "application_mode": "offline",
+    "official_application_url": "https://www.tn.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "breakfast", "school", "nutrition", "student", "primary"],
+    "required_documents": [],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Resident / student in Tamil Nadu"},
+        {"field": "is_student", "operator": "equals", "value": true, "description": "Enrolled school student"},
+        {"field": "age", "operator": "between", "value": [5, 12], "description": "Typical primary school age band (Classes 1–5)"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_VIDIYAL_PAYANAM",
+    "name": "Vidiyal Payanam (Free Bus Travel for Women – TN)",
+    "name_ta": "விடியல் பயணம் (மகளிர் கட்டணமில்லா பேருந்து பயணம்)",
+    "name_hi": "विडियल पयनम (तमिलनाडु महिलाओं के लिए निःशुल्क बस यात्रा)",
+    "short_description": "Zero-fare travel for women, girls, and eligible commuters on Tamil Nadu ordinary town buses.",
+    "description": "Tamil Nadu public transport welfare initiative enabling women and girl students to travel free of charge in designated ordinary-fare town buses operated by State Transport Undertakings. Verify eligible bus routes and concessions on tn.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "Transport Department",
+    "target_beneficiaries": ["women_entrepreneur", "student", "daily_wage_worker", "senior_citizen"],
+    "categories": ["women-and-child-development", "social-security", "financial-assistance"],
+    "benefit_type": "service",
+    "financial_benefit_summary": "Zero-ticket travel on designated ordinary town buses across Tamil Nadu",
+    "eligibility_summary": "Women, girl students, and notified beneficiary groups boarding ordinary-fare TNSTC / MTC town buses.",
+    "application_procedure": ["Board designated pink/ordinary-fare town bus and collect zero-value ticket from the conductor"],
+    "application_mode": "offline",
+    "official_application_url": "https://www.tn.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "free bus", "women", "transport", "vidiyal payanam", "travel"],
+    "required_documents": [],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Commuting in Tamil Nadu"},
+        {"field": "gender", "operator": "equals", "value": "female", "description": "Women and girl commuters (see official orders for additional notified groups)"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_MAKKALAI_THEDI_MARUTHUVAM",
+    "name": "Makkalai Thedi Maruthuvam (Doorstep Healthcare – TN)",
+    "name_ta": "மக்களைத் தேடி மருத்துவம்",
+    "name_hi": "मक्कलै थेडी मरुथुवम (तमिलनाडु घर-द्वार स्वास्थ्य सेवा)",
+    "short_description": "Doorstep screening, medicines, and follow-up care for hypertension, diabetes, and chronic illnesses in Tamil Nadu.",
+    "description": "Tamil Nadu public health initiative delivering essential non-communicable disease screening, medicines, physiotherapy, and palliative care at citizens' doorsteps through community health workers.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "Health & Family Welfare Department",
+    "target_beneficiaries": ["senior_citizen", "rural_citizen", "economically_disadvantaged"],
+    "categories": ["healthcare", "senior-citizen-welfare"],
+    "benefit_type": "service",
+    "financial_benefit_summary": "Free doorstep screening and chronic-care medication delivery",
+    "eligibility_summary": "Tamil Nadu residents (priority screening typically for adults aged 45+ and bedridden/chronic-care patients).",
+    "application_procedure": ["Register with your local Primary Health Centre (PHC) or Women Health Volunteer during doorstep visits"],
+    "application_mode": "offline",
+    "official_application_url": "https://www.tn.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "health", "doorstep", "diabetes", "senior", "medicine"],
+    "required_documents": [],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Tamil Nadu resident"},
+        {"field": "age", "operator": "greater_than_or_equal", "value": 45, "description": "Routine NCD screening priority age 45+ (chronic patients of any age covered locally)"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_INNUYIR_KAPPOM",
+    "name": "Innuyir Kaapom – Nammai Kaakkum 48 (TN)",
+    "name_ta": "இன்னுயிர் காப்போம் – நம்மைக் காக்கும் 48",
+    "name_hi": "इन्नुयिर काप्पोम – 48 घंटे आपातकालीन दुर्घटना सुरक्षा (तमिलनाडु)",
+    "short_description": "Cashless emergency medical treatment during the first 48 hours after road accidents in Tamil Nadu.",
+    "description": "Emergency trauma care scheme providing immediate life-saving treatment at empanelled public and private hospitals across Tamil Nadu for the first 48 hours following a road accident. Verify coverage cap on official portal.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "Health & Family Welfare Department",
+    "target_beneficiaries": ["economically_disadvantaged", "rural_citizen", "daily_wage_worker"],
+    "categories": ["healthcare", "insurance"],
+    "benefit_type": "insurance",
+    "financial_benefit_summary": "Cashless emergency trauma care during first 48 hours (verify notified limit at tn.gov.in)",
+    "eligibility_summary": "Any road accident victim requiring urgent emergency care at empanelled hospitals inside Tamil Nadu.",
+    "application_procedure": ["Bring accident victim directly to any empanelled Innuyir Kaapom hospital for immediate care"],
+    "application_mode": "offline",
+    "official_application_url": "https://www.tn.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "accident", "emergency", "hospital", "cashless", "healthcare"],
+    "required_documents": [],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Accident care inside Tamil Nadu"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_ILLAM_THEDI_KALVI",
+    "name": "Illam Thedi Kalvi (Education at Doorstep – TN)",
+    "name_ta": "இல்லம் தேடிக் கல்வி",
+    "name_hi": "इल्लम थेडी कल्वी (तमिलनाडु घर-द्वार शिक्षा)",
+    "short_description": "Free after-school community learning centres for school children in Tamil Nadu.",
+    "description": "Volunteer-led community learning programme offering supportive after-school sessions in foundational literacy and numeracy for government school students across Tamil Nadu.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "School Education Department",
+    "target_beneficiaries": ["student", "rural_citizen"],
+    "categories": ["education", "rural-development"],
+    "benefit_type": "service",
+    "financial_benefit_summary": "Free community after-school learning support",
+    "eligibility_summary": "School students studying in Classes 1–8 in Tamil Nadu.",
+    "application_procedure": ["Enroll through your local school teacher or neighbourhood volunteer centre"],
+    "application_mode": "offline",
+    "official_application_url": "https://www.tn.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "education", "school", "after-school", "student"],
+    "required_documents": [],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Tamil Nadu resident"},
+        {"field": "is_student", "operator": "equals", "value": true, "description": "School student"},
+        {"field": "age", "operator": "between", "value": [6, 15], "description": "School age range (Classes 1–8)"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_ANNAL_AMBEDKAR_BUSINESS",
+    "name": "Annal Ambedkar Business Champions Scheme (AABCS – TN)",
+    "name_ta": "அண்ணல் அம்பேத்கர் தொழில் முன்னோடிகள் திட்டம்",
+    "name_hi": "अण्णल अंबेडकर व्यवसाय चैंपियन योजना (तमिलनाडु)",
+    "short_description": "Capital subsidy and interest subvention reference for SC/ST entrepreneurs in Tamil Nadu.",
+    "description": "Tamil Nadu MSME entrepreneurship support scheme offering capital subsidy and interest subvention for eligible SC/ST entrepreneurs starting or expanding manufacturing, service, or trading enterprises. Verify current subsidy terms on msmeonline.tn.gov.in / tn.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "MSME Department",
+    "target_beneficiaries": ["entrepreneur", "small_business_owner"],
+    "categories": ["entrepreneurship", "subsidy", "employment"],
+    "benefit_type": "subsidy",
+    "financial_benefit_summary": "Verify current capital subsidy & interest subvention percentages at tn.gov.in",
+    "eligibility_summary": "Tamil Nadu SC/ST entrepreneurs aged 18+ establishing or expanding eligible enterprises.",
+    "application_procedure": ["Apply online through the official Tamil Nadu MSME / DIC portal", "Submit project report and community proof"],
+    "application_mode": "online",
+    "official_application_url": "https://www.tn.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "sc", "st", "msme", "entrepreneur", "business", "subsidy"],
+    "required_documents": [
+      {"doc_type": "community_certificate", "doc_name": "Community Certificate (SC/ST)", "is_mandatory": true, "issuing_authority": "Revenue Department"},
+      {"doc_type": "bank_passbook", "doc_name": "Enterprise Bank Account", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Tamil Nadu resident"},
+        {"field": "owns_business", "operator": "equals", "value": true, "description": "Starting or expanding an enterprise"},
+        {"field": "social_category", "operator": "in", "value": ["SC", "ST"], "description": "SC or ST category (with consent)"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "KA_GRUHA_LAKSHMI",
+    "name": "Gruha Lakshmi Scheme (Karnataka)",
+    "name_ta": "கிருஹ லட்சுமி திட்டம் (கர்நாடகா)",
+    "name_hi": "गृह लक्ष्मी योजना (कर्नाटक)",
+    "short_description": "Monthly financial assistance for eligible women heads of households in Karnataka.",
+    "description": "Karnataka Guarantee Scheme providing direct monthly financial support to women listed as the head of household on eligible ration cards. Verify exact exclusions (such as taxpayer/GST criteria) at sevasindhu.karnataka.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Karnataka",
+    "ministry": "Government of Karnataka",
+    "department": "Women & Child Development Department",
+    "target_beneficiaries": ["women_entrepreneur", "economically_disadvantaged"],
+    "categories": ["women-and-child-development", "financial-assistance", "social-security"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Monthly DBT support for eligible women heads of households — verify at sevasindhu.karnataka.gov.in",
+    "eligibility_summary": "Women heads of households holding valid Karnataka APL/BPL/Antyodaya ration cards (taxpayer exclusions apply).",
+    "application_procedure": ["Apply online via Seva Sindhu Guarantee portal or nearest Grama One / Karnataka One centre"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://sevasindhu.karnataka.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["karnataka", "women", "gruha lakshmi", "monthly", "household"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "Karnataka Family Ration Card", "is_mandatory": true, "issuing_authority": "Food & Civil Supplies"},
+      {"doc_type": "bank_passbook", "doc_name": "Bank Account Details", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Karnataka", "description": "Karnataka resident"},
+        {"field": "gender", "operator": "equals", "value": "female", "description": "Woman head of household"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "KA_SHAKTI_FREE_BUS",
+    "name": "Shakti Scheme (Free Bus Travel for Women – Karnataka)",
+    "name_ta": "சக்தி திட்டம் – மகளிர் இலவச பேருந்து பயணம் (கர்நாடகா)",
+    "name_hi": "शक्ति योजना – महिलाओं के लिए निःशुल्क बस यात्रा (कर्नाटक)",
+    "short_description": "Free travel for women residents across ordinary and express non-AC state transport buses in Karnataka.",
+    "description": "Karnataka public transport guarantee enabling women domiciled in Karnataka to travel free on eligible non-premium state road transport corporation buses (KSRTC, BMTC, NWKRTC, KKRTC). Verify latest card rules on sevasindhu.karnataka.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Karnataka",
+    "ministry": "Government of Karnataka",
+    "department": "Transport Department",
+    "target_beneficiaries": ["women_entrepreneur", "student", "daily_wage_worker"],
+    "categories": ["women-and-child-development", "social-security"],
+    "benefit_type": "service",
+    "financial_benefit_summary": "Zero-fare travel on eligible state non-AC buses across Karnataka",
+    "eligibility_summary": "Women and girl students residing in Karnataka.",
+    "application_procedure": ["Travel with valid Karnataka domicile proof or Shakti Smart Card when notified"],
+    "application_mode": "offline",
+    "official_application_url": "https://sevasindhu.karnataka.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["karnataka", "women", "free bus", "shakti", "transport"],
+    "required_documents": [],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Karnataka", "description": "Karnataka resident"},
+        {"field": "gender", "operator": "equals", "value": "female", "description": "Women and girl commuters"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "KA_GRUHA_JYOTHI",
+    "name": "Gruha Jyothi Scheme (Karnataka)",
+    "name_ta": "கிருஹ ஜோதி இலவச மின்சாரத் திட்டம் (கர்நாடகா)",
+    "name_hi": "गृह ज्योति निःशुल्क बिजली योजना (कर्नाटक)",
+    "short_description": "Household electricity subsidy reference for eligible domestic consumers in Karnataka.",
+    "description": "Provides electricity bill waiver up to the notified monthly unit entitlement based on historical household average consumption for Karnataka residential ESCOM connections. Confirm eligibility formula on sevasindhu.karnataka.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Karnataka",
+    "ministry": "Government of Karnataka",
+    "department": "Energy Department",
+    "target_beneficiaries": ["economically_disadvantaged", "rural_citizen", "housing_seeker"],
+    "categories": ["subsidy", "financial-assistance", "environment"],
+    "benefit_type": "subsidy",
+    "financial_benefit_summary": "Domestic electricity subsidy up to notified unit cap — verify at sevasindhu.karnataka.gov.in",
+    "eligibility_summary": "Residential domestic electricity account holders / tenants in Karnataka.",
+    "application_procedure": ["Register ESCOM account ID via Seva Sindhu portal"],
+    "application_mode": "online",
+    "official_application_url": "https://sevasindhu.karnataka.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["karnataka", "electricity", "subsidy", "gruha jyothi", "power"],
+    "required_documents": [
+      {"doc_type": "residence_certificate", "doc_name": "Electricity Account / Residence Proof", "is_mandatory": true, "issuing_authority": "ESCOM / Local Body"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Karnataka", "description": "Karnataka residential consumer"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "KA_YUVA_NIDHI",
+    "name": "Yuva Nidhi Scheme (Karnataka)",
+    "name_ta": "யுவ நிதி வேலையில்லா பட்டதாரி உதவித்தொகை (கர்நாடகா)",
+    "name_hi": "युवा निधि योजना (कर्नाटक)",
+    "short_description": "Monthly unemployment allowance reference for recent Karnataka graduates and diploma holders.",
+    "description": "Supports eligible unemployed graduates and diploma holders domiciled in Karnataka for a notified transition period while seeking employment or skill training. Verify graduation year windows on sevasindhu.karnataka.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Karnataka",
+    "ministry": "Government of Karnataka",
+    "department": "Skill Development, Entrepreneurship & Livelihood Department",
+    "target_beneficiaries": ["unemployed_graduate", "student"],
+    "categories": ["employment", "skill-development", "financial-assistance"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Verify current graduate/diploma monthly allowance at sevasindhu.karnataka.gov.in",
+    "eligibility_summary": "Karnataka domiciled unemployed graduates and diploma holders meeting notified passing-year rules.",
+    "application_procedure": ["Apply online via Seva Sindhu Guarantee portal and complete monthly self-declaration"],
+    "application_mode": "online",
+    "official_application_url": "https://sevasindhu.karnataka.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["karnataka", "unemployed", "graduate", "diploma", "youth", "yuva nidhi"],
+    "required_documents": [
+      {"doc_type": "marksheet", "doc_name": "Degree / Diploma Certificate", "is_mandatory": true, "issuing_authority": "University / Board"},
+      {"doc_type": "residence_certificate", "doc_name": "Karnataka Domicile Proof", "is_mandatory": true, "issuing_authority": "Revenue Dept"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Karnataka", "description": "Karnataka resident"},
+        {"field": "employment_status", "operator": "equals", "value": "unemployed", "description": "Currently unemployed"},
+        {"field": "education_level", "operator": "in", "value": ["undergraduate", "diploma", "postgraduate"], "description": "Graduate or diploma holder"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "KL_LIFE_MISSION",
+    "name": "LIFE Mission Housing Scheme (Kerala)",
+    "name_ta": "லைஃப் மிஷன் வீட்டு வசதித் திட்டம் (கேரளா)",
+    "name_hi": "लाइफ मिशन आवास योजना (केरल)",
+    "short_description": "Comprehensive housing mission providing safe homes to landless and homeless families in Kerala.",
+    "description": "Kerala's flagship Livelihood, Inclusion and Financial Empowerment (LIFE) Mission delivers durable houses and livelihood support to eligible landless and houseless families. Confirm selection lists at local body offices or kerala.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Kerala",
+    "ministry": "Government of Kerala",
+    "department": "Local Self Government Department",
+    "target_beneficiaries": ["housing_seeker", "economically_disadvantaged", "rural_citizen"],
+    "categories": ["housing", "social-security", "rural-development"],
+    "benefit_type": "housing",
+    "financial_benefit_summary": "Housing assistance / apartment allotment — verify current stage at kerala.gov.in",
+    "eligibility_summary": "Homeless / landless households residing in Kerala meeting official income and priority lists.",
+    "application_procedure": ["Apply during open LIFE Mission survey windows via Grama Panchayat / Municipality / Akshaya centre"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://kerala.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["kerala", "housing", "life mission", "home", "homeless"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "Kerala Ration Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"},
+      {"doc_type": "income_certificate", "doc_name": "Income Certificate", "is_mandatory": true, "issuing_authority": "Revenue Dept"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Kerala", "description": "Kerala resident"},
+        {"field": "owns_house", "operator": "equals", "value": false, "description": "Does not own a pucca house"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "KL_KARUNYA_KASP",
+    "name": "Karunya Arogya Suraksha Padhathi (KASP – Kerala)",
+    "name_ta": "காருண்யா ஆரோக்கிய பாதுகாப்புத் திட்டம் (கேரளா)",
+    "name_hi": "कारुण्य आरोग्य सुरक्षा पद्धति (केरल)",
+    "short_description": "Health insurance coverage for eligible vulnerable families in Kerala for cashless hospitalization.",
+    "description": "Integrated state health assurance scheme converging with PM-JAY to provide cashless secondary and tertiary medical treatment at empanelled hospitals across Kerala. Verify family card status at sha.kerala.gov.in / kerala.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Kerala",
+    "ministry": "Government of Kerala",
+    "department": "State Health Agency (SHA) Kerala",
+    "target_beneficiaries": ["economically_disadvantaged", "senior_citizen", "rural_citizen"],
+    "categories": ["healthcare", "insurance", "social-security"],
+    "benefit_type": "insurance",
+    "financial_benefit_summary": "Cashless family hospitalization cover — verify exact annual limit on kerala.gov.in",
+    "eligibility_summary": "Priority / economically vulnerable Kerala families listed under official SECC / state beneficiary registry.",
+    "application_procedure": ["Verify card eligibility at nearest empanelled hospital kiosk or Akshaya centre"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://kerala.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["kerala", "health", "insurance", "karunya", "kasp", "hospital"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "Kerala Priority Ration Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Kerala", "description": "Kerala resident"},
+        {"field": "has_bpl_card", "operator": "equals", "value": true, "description": "Priority / BPL household card"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "KL_KUDUMBASHREE",
+    "name": "Kudumbashree Women Empowerment & Micro-Enterprise Mission (Kerala)",
+    "name_ta": "குடும்பஸ்ரீ மகளிர் சுய உதவிக்குழு திட்டம் (கேரளா)",
+    "name_hi": "कुडुम्बश्री महिला सशक्तिकरण मिशन (केरल)",
+    "short_description": "Statewide women's neighbourhood-group network supporting micro-enterprises, thrift credit, and livelihoods.",
+    "description": "One of India's largest women-led poverty eradication and community enterprise missions, offering SHG/NHG credit linkage, entrepreneurship training, and market access through local self-governments in Kerala.",
+    "government_level": "state",
+    "applicable_state": "Kerala",
+    "ministry": "Government of Kerala",
+    "department": "State Poverty Eradication Mission (Kudumbashree)",
+    "target_beneficiaries": ["self_help_group", "women_entrepreneur", "rural_citizen"],
+    "categories": ["women-and-child-development", "entrepreneurship", "rural-development"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "NHG thrift/credit linkage, livelihood training & enterprise support",
+    "eligibility_summary": "Women residents of Kerala participating in local Neighbourhood Groups (NHG / CDS).",
+    "application_procedure": ["Join your local ward Neighbourhood Group (NHG) through the local Grama Panchayat / Municipality"],
+    "application_mode": "offline",
+    "official_application_url": "https://kerala.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["kerala", "kudumbashree", "shg", "women", "enterprise", "livelihood"],
+    "required_documents": [
+      {"doc_type": "bank_passbook", "doc_name": "Bank Account / NHG Passbook", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Kerala", "description": "Kerala resident"},
+        {"field": "gender", "operator": "equals", "value": "female", "description": "Women participants"},
+        {"field": "is_shg_member", "operator": "equals", "value": true, "description": "SHG / NHG member"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "KL_KERALA_SOCIAL_PENSION",
+    "name": "Kerala Social Security Pension (Welfare Pension)",
+    "name_ta": "கேரளா சமூக பாதுகாப்பு ஓய்வூதியம்",
+    "name_hi": "केरल सामाजिक सुरक्षा पेंशन योजना",
+    "short_description": "Monthly social welfare pension reference for eligible senior citizens, widows, and persons with disabilities in Kerala.",
+    "description": "Umbrella welfare pension programme administered via local bodies covering Indira Gandhi National Old Age Pension, agricultural workers, widows, and differently abled persons in Kerala. Verify current payout rate and income ceiling on kerala.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Kerala",
+    "ministry": "Government of Kerala",
+    "department": "Finance & Local Self Government Department",
+    "target_beneficiaries": ["senior_citizen", "person_with_disability", "economically_disadvantaged"],
+    "categories": ["pension", "senior-citizen-welfare", "social-security"],
+    "benefit_type": "pension",
+    "financial_benefit_summary": "Verify current monthly social security pension amount at kerala.gov.in",
+    "eligibility_summary": "Eligible senior citizens (60+), widows, or persons with disabilities meeting Kerala income ceiling.",
+    "application_procedure": ["Apply through your Grama Panchayat / Municipality or Akshaya centre"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://kerala.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["kerala", "pension", "senior", "welfare", "disability"],
+    "required_documents": [
+      {"doc_type": "income_certificate", "doc_name": "Income Certificate", "is_mandatory": true, "issuing_authority": "Village Office"},
+      {"doc_type": "bank_passbook", "doc_name": "Bank Account Details", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Kerala", "description": "Kerala resident"},
+        {
+          "operator": "OR",
+          "conditions": [
+            {"field": "age", "operator": "greater_than_or_equal", "value": 60, "description": "Senior citizen aged 60+"},
+            {"field": "has_disability", "operator": "equals", "value": true, "description": "Person with disability"}
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "MH_LADKI_BAHIN",
+    "name": "Mukhyamantri Majhi Ladki Bahin Yojana (Maharashtra)",
+    "name_ta": "முதலமைச்சர் மாஜி லட்கி பஹின் திட்டம் (மகாராஷ்டிரா)",
+    "name_hi": "मुख्यमंत्री माझी लाड़की बहिण योजना (महाराष्ट्र)",
+    "short_description": "Monthly financial assistance reference for eligible women residents aged 21–65 in Maharashtra.",
+    "description": "Maharashtra women empowerment initiative offering monthly DBT financial assistance to eligible women from families within notified annual income limits. Verify active deadlines and eKYC requirements on maharashtra.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Maharashtra",
+    "ministry": "Government of Maharashtra",
+    "department": "Women and Child Development Department",
+    "target_beneficiaries": ["women_entrepreneur", "economically_disadvantaged"],
+    "categories": ["women-and-child-development", "financial-assistance", "social-security"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Verify current monthly DBT benefit & registration status at maharashtra.gov.in",
+    "eligibility_summary": "Women aged 21–65 residing in Maharashtra with family income within notified ceiling (verify exclusions online).",
+    "application_procedure": ["Apply via official portal / Nari Shakti Doot app / Anganwadi or Setu Suvidha Kendra"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.maharashtra.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["maharashtra", "women", "ladki bahin", "monthly", "dbt"],
+    "required_documents": [
+      {"doc_type": "income_certificate", "doc_name": "Income Proof / Yellow or Orange Ration Card", "is_mandatory": true, "issuing_authority": "Revenue / Civil Supplies"},
+      {"doc_type": "residence_certificate", "doc_name": "Maharashtra Domicile Proof", "is_mandatory": true, "issuing_authority": "Revenue Dept"},
+      {"doc_type": "bank_passbook", "doc_name": "DBT-enabled Bank Account", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Maharashtra", "description": "Maharashtra resident"},
+        {"field": "gender", "operator": "equals", "value": "female", "description": "Women applicants"},
+        {"field": "age", "operator": "between", "value": [21, 65], "description": "Age between 21 and 65 years"},
+        {"field": "annual_family_income", "operator": "less_than_or_equal", "value": 250000, "description": "Reference annual income ceiling (verify latest G.O.)"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "MH_MJPJAY",
+    "name": "Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY – Maharashtra)",
+    "name_ta": "மகாத்மா ஜோதிராவ் பூலே மக்கள் ஆரோக்கிய திட்டம் (மகாராஷ்டிரா)",
+    "name_hi": "महात्मा ज्योतिराव फुले जन आरोग्य योजना (महाराष्ट्र)",
+    "short_description": "Statewide cashless hospitalization health protection scheme for Maharashtra families.",
+    "description": "Flagship health assurance programme covering cashless secondary and tertiary surgeries and medical procedures at empanelled hospitals across Maharashtra. Confirm coverage ceiling and card eligibility at maharashtra.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Maharashtra",
+    "ministry": "Government of Maharashtra",
+    "department": "Public Health Department",
+    "target_beneficiaries": ["economically_disadvantaged", "rural_citizen", "senior_citizen", "farmer"],
+    "categories": ["healthcare", "insurance", "social-security"],
+    "benefit_type": "insurance",
+    "financial_benefit_summary": "Cashless family health cover — verify notified annual limit on maharashtra.gov.in",
+    "eligibility_summary": "Eligible Maharashtra families with notified ration card / domicile proof.",
+    "application_procedure": ["Visit an empanelled hospital Arogyamitra desk with valid ration card and residence proof"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.maharashtra.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["maharashtra", "health", "insurance", "mjpjay", "hospital"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "Maharashtra Ration Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Maharashtra", "description": "Maharashtra resident"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "MH_YUVA_KARYA_PRASHIKSHAN",
+    "name": "Mukhyamantri Yuva Karya Prashikshan Yojana (Maharashtra)",
+    "name_ta": "முதலமைச்சர் இளைஞர் பணி பயிற்சித் திட்டம் (மகாராஷ்டிரா)",
+    "name_hi": "मुख्यमंत्री युवा कार्य प्रशिक्षण योजना (महाराष्ट्र)",
+    "short_description": "Paid apprenticeship and on-the-job skill training stipend for educated youth in Maharashtra.",
+    "description": "Connects eligible 12th pass, ITI, diploma, graduate, and postgraduate job seekers in Maharashtra with industry and government establishments for paid practical training. Verify stipend tiers on maharashtra.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Maharashtra",
+    "ministry": "Government of Maharashtra",
+    "department": "Skill Development, Employment & Entrepreneurship Department",
+    "target_beneficiaries": ["unemployed_graduate", "student"],
+    "categories": ["skill-development", "employment", "financial-assistance"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Verify current education-tier monthly training stipend at maharashtra.gov.in",
+    "eligibility_summary": "Maharashtra residents aged 18–35 with minimum 12th/ITI/diploma/degree qualification.",
+    "application_procedure": ["Register on the official Maharashtra employment / Rojgar portal and apply to listed internships"],
+    "application_mode": "online",
+    "official_application_url": "https://www.maharashtra.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["maharashtra", "youth", "internship", "training", "unemployed", "stipend"],
+    "required_documents": [
+      {"doc_type": "marksheet", "doc_name": "Educational Qualification Certificate", "is_mandatory": true, "issuing_authority": "Board / University"},
+      {"doc_type": "residence_certificate", "doc_name": "Maharashtra Domicile Proof", "is_mandatory": true, "issuing_authority": "Revenue Dept"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Maharashtra", "description": "Maharashtra resident"},
+        {"field": "age", "operator": "between", "value": [18, 35], "description": "Age between 18 and 35 years"},
+        {"field": "employment_status", "operator": "equals", "value": "unemployed", "description": "Job seeker seeking training"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "MH_NAMO_SHETKARI",
+    "name": "Namo Shetkari Mahasanman Nidhi Yojana (Maharashtra)",
+    "name_ta": "நமோ ஷெட்கரி விவசாயிகள் உதவித்தொகை (மகாராஷ்டிரா)",
+    "name_hi": "नमो शेतकरी महासम्मान निधि योजना (महाराष्ट्र)",
+    "short_description": "State top-up income support reference for eligible PM-KISAN farmer families in Maharashtra.",
+    "description": "Provides additional annual state financial assistance to landholding farmer families in Maharashtra who are registered and eligible under PM-KISAN. Confirm installment details on maharashtra.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Maharashtra",
+    "ministry": "Government of Maharashtra",
+    "department": "Agriculture Department",
+    "target_beneficiaries": ["farmer", "rural_citizen"],
+    "categories": ["agriculture", "financial-assistance", "rural-development"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "State top-up DBT for eligible PM-KISAN farmers — verify at maharashtra.gov.in",
+    "eligibility_summary": "Maharashtra landholding farmers registered under PM-KISAN.",
+    "application_procedure": ["Maintain active verified PM-KISAN farmer registration and DBT bank linkage"],
+    "application_mode": "online",
+    "official_application_url": "https://www.maharashtra.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["maharashtra", "farmer", "agriculture", "namo shetkari", "kisan"],
+    "required_documents": [
+      {"doc_type": "land_ownership", "doc_name": "7/12 Land Extract", "is_mandatory": true, "issuing_authority": "Revenue Dept"},
+      {"doc_type": "bank_passbook", "doc_name": "DBT Bank Account", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Maharashtra", "description": "Maharashtra resident"},
+        {"field": "owns_agricultural_land", "operator": "equals", "value": true, "description": "Landholding farmer family"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "UP_KANYA_SUMANGALA",
+    "name": "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+    "name_ta": "முதலமைச்சர் கன்யா சுமங்கலா திட்டம் (உத்தரப் பிரதேசம்)",
+    "name_hi": "मुख्यमंत्री कन्या सुमंगला योजना (उत्तर प्रदेश)",
+    "short_description": "Staged financial incentive supporting girl children from birth through higher education in Uttar Pradesh.",
+    "description": "Supports health, immunization, school enrollment, and higher education of eligible girl children in Uttar Pradesh through six milestone DBT transfers. Verify current total grant and rules at mksy.up.gov.in / up.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Uttar Pradesh",
+    "ministry": "Government of Uttar Pradesh",
+    "department": "Women Welfare Department",
+    "target_beneficiaries": ["student", "economically_disadvantaged"],
+    "categories": ["women-and-child-development", "education", "financial-assistance"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Milestone DBT grants from birth to graduation — verify exact slabs at up.gov.in",
+    "eligibility_summary": "Permanent resident families of Uttar Pradesh with eligible girl children and income within notified cap.",
+    "application_procedure": ["Apply online through the official UP Kanya Sumangala portal"],
+    "application_mode": "online",
+    "official_application_url": "https://up.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["uttar pradesh", "girl child", "education", "kanya sumangala", "scholarship"],
+    "required_documents": [
+      {"doc_type": "income_certificate", "doc_name": "Family Income Certificate", "is_mandatory": true, "issuing_authority": "Tehsildar"},
+      {"doc_type": "residence_certificate", "doc_name": "UP Domicile Certificate", "is_mandatory": true, "issuing_authority": "Revenue Dept"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Uttar Pradesh", "description": "Uttar Pradesh resident"},
+        {"field": "gender", "operator": "equals", "value": "female", "description": "Girl child beneficiary"},
+        {"field": "annual_family_income", "operator": "less_than_or_equal", "value": 300000, "description": "Reference annual income limit (verify latest G.O.)"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "UP_SWAMI_VIVEKANANDA_YUVA",
+    "name": "Swami Vivekananda Yuva Sashaktikaran Yojana (UP)",
+    "name_ta": "சுவாமி விவேகானந்தர் இளைஞர் அதிகாரமளிப்பு திட்டம் (UP)",
+    "name_hi": "स्वामी विवेकानंद युवा सशक्तिकरण योजना (उत्तर प्रदेश)",
+    "short_description": "Digital empowerment scheme providing tablets/smartphones to eligible higher-education students in UP.",
+    "description": "Supports technical, medical, diploma, undergraduate, and postgraduate students enrolled in recognized Uttar Pradesh institutions with digital devices for learning and employability. Confirm rollout status via DigiShakti / up.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Uttar Pradesh",
+    "ministry": "Government of Uttar Pradesh",
+    "department": "IT & Electronics Department",
+    "target_beneficiaries": ["student"],
+    "categories": ["education", "skill-development"],
+    "benefit_type": "service",
+    "financial_benefit_summary": "Subsidized/free tablet or smartphone via institution (verify active batch at up.gov.in)",
+    "eligibility_summary": "Regular students enrolled in eligible UG/PG/diploma/technical courses in Uttar Pradesh.",
+    "application_procedure": ["Data submitted automatically by enrolled colleges via official DigiShakti portal"],
+    "application_mode": "online",
+    "official_application_url": "https://up.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["uttar pradesh", "student", "tablet", "smartphone", "digishakti", "education"],
+    "required_documents": [
+      {"doc_type": "bonafide_certificate", "doc_name": "College Enrollment ID", "is_mandatory": true, "issuing_authority": "Institution"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Uttar Pradesh", "description": "Uttar Pradesh student"},
+        {"field": "is_student", "operator": "equals", "value": true, "description": "Currently enrolled student"},
+        {"field": "education_level", "operator": "in", "value": ["diploma", "undergraduate", "postgraduate"], "description": "Higher/technical education"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "UP_SCHOLARSHIP",
+    "name": "Uttar Pradesh Pre- & Post-Matric Scholarship",
+    "name_ta": "உத்தரப் பிரதேச கல்வி உதவித்தொகை",
+    "name_hi": "उत्तर प्रदेश प्री एवं पोस्ट-मैट्रिक छात्रवृत्ति",
+    "short_description": "Unified state scholarship portal for eligible school and college students domiciled in Uttar Pradesh.",
+    "description": "Offers tuition fee reimbursement and maintenance allowances across General, OBC, SC, ST, and Minority student categories subject to annual family income ceilings. Confirm exact deadlines at scholarship.up.gov.in / up.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Uttar Pradesh",
+    "ministry": "Government of Uttar Pradesh",
+    "department": "Social Welfare Department",
+    "target_beneficiaries": ["student"],
+    "categories": ["education", "financial-assistance"],
+    "benefit_type": "scholarship",
+    "financial_benefit_summary": "Fee reimbursement & maintenance grant — verify category ceilings at up.gov.in",
+    "eligibility_summary": "UP domiciled students enrolled in recognized schools/colleges meeting notified income limits.",
+    "application_procedure": ["Apply online through the official UP Scholarship portal before annual closing date"],
+    "application_mode": "online",
+    "official_application_url": "https://up.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["uttar pradesh", "scholarship", "student", "post-matric", "college"],
+    "required_documents": [
+      {"doc_type": "income_certificate", "doc_name": "Income Certificate", "is_mandatory": true, "issuing_authority": "Revenue Dept"},
+      {"doc_type": "bonafide_certificate", "doc_name": "Fee Receipt & Bonafide", "is_mandatory": true, "issuing_authority": "Institution"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Uttar Pradesh", "description": "UP resident"},
+        {"field": "is_student", "operator": "equals", "value": true, "description": "Enrolled student"},
+        {"field": "annual_family_income", "operator": "less_than_or_equal", "value": 250000, "description": "Reference income limit (verify category-specific cap online)"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "UP_VISHWAKARMA_SHRAM",
+    "name": "Vishwakarma Shram Samman Yojana (Uttar Pradesh)",
+    "name_ta": "விஸ்வகர்மா ஷ்ரம் சம்மான் திட்டம் (UP)",
+    "name_hi": "विश्वकर्मा श्रम सम्मान योजना (उत्तर प्रदेश)",
+    "short_description": "Free skill training, modern toolkits, and micro-enterprise support for traditional artisans in UP.",
+    "description": "Empowers traditional craftspeople and artisans (carpenters, tailors, weavers, blacksmiths, potters, barbers, etc.) in Uttar Pradesh with short-term training, toolkits, and credit linkages.",
+    "government_level": "state",
+    "applicable_state": "Uttar Pradesh",
+    "ministry": "Government of Uttar Pradesh",
+    "department": "MSME & Export Promotion Department",
+    "target_beneficiaries": ["daily_wage_worker", "small_business_owner", "entrepreneur"],
+    "categories": ["skill-development", "entrepreneurship", "employment"],
+    "benefit_type": "subsidy",
+    "financial_benefit_summary": "Free trade training, toolkit & credit facilitation — verify at up.gov.in",
+    "eligibility_summary": "UP residents aged 18+ practicing eligible traditional artisan trades.",
+    "application_procedure": ["Apply online via official UP MSME portal"],
+    "application_mode": "online",
+    "official_application_url": "https://up.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["uttar pradesh", "artisan", "toolkit", "skill", "msme", "worker"],
+    "required_documents": [
+      {"doc_type": "residence_certificate", "doc_name": "UP Residence Proof", "is_mandatory": true, "issuing_authority": "Revenue Dept"},
+      {"doc_type": "bank_passbook", "doc_name": "Bank Account Details", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Uttar Pradesh", "description": "UP resident"},
+        {"field": "age", "operator": "greater_than_or_equal", "value": 18, "description": "Age 18 or above"},
+        {"field": "occupation", "operator": "in", "value": ["daily_wage_worker", "artisan", "small_business_owner", "entrepreneur"], "description": "Artisan or self-employed worker"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "PB_ASHIRWAD",
+    "name": "Ashirwad (Shagun) Scheme (Punjab)",
+    "name_ta": "ஆசிர்வாத் திட்டம் (பஞ்சாப்)",
+    "name_hi": "आशीर्वाद (शगुन) योजना (पंजाब)",
+    "short_description": "Financial assistance reference for eligible low-income families on the marriage of a daughter in Punjab.",
+    "description": "Social justice welfare initiative in Punjab providing financial assistance to eligible SC, BC, EWS, and minority families at the time of their daughter's marriage. Confirm current grant amount at punjab.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Punjab",
+    "ministry": "Government of Punjab",
+    "department": "Social Justice, Empowerment and Minorities Department",
+    "target_beneficiaries": ["economically_disadvantaged", "women_entrepreneur"],
+    "categories": ["women-and-child-development", "financial-assistance", "social-security"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Verify current one-time marriage grant amount on punjab.gov.in",
+    "eligibility_summary": "Punjab resident low-income families meeting notified category and annual income norms.",
+    "application_procedure": ["Apply online through the official Punjab Ashirwad portal or Sewa Kendra"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://punjab.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["punjab", "ashirwad", "shagun", "women", "marriage", "grant"],
+    "required_documents": [
+      {"doc_type": "income_certificate", "doc_name": "Income Certificate", "is_mandatory": true, "issuing_authority": "Revenue Dept"},
+      {"doc_type": "residence_certificate", "doc_name": "Punjab Residence Proof", "is_mandatory": true, "issuing_authority": "Revenue Dept"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Punjab", "description": "Punjab resident"},
+        {"field": "gender", "operator": "equals", "value": "female", "description": "Daughter / woman beneficiary"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "PB_FREE_BUS_WOMEN",
+    "name": "Free Bus Travel Scheme for Women (Punjab)",
+    "name_ta": "பெண்களுக்கான இலவச பேருந்து பயணம் (பஞ்சாப்)",
+    "name_hi": "महिलाओं के लिए निःशुल्क बस यात्रा योजना (पंजाब)",
+    "short_description": "Zero-fare travel for women domiciled in Punjab on state-run ordinary government buses.",
+    "description": "Enables women and girl residents of Punjab to travel free of cost inside the state on ordinary non-AC buses operated by PRTC, PUNBUS, and Chandigarh Transport Undertaking city services where applicable.",
+    "government_level": "state",
+    "applicable_state": "Punjab",
+    "ministry": "Government of Punjab",
+    "department": "Transport Department",
+    "target_beneficiaries": ["women_entrepreneur", "student", "senior_citizen", "daily_wage_worker"],
+    "categories": ["women-and-child-development", "social-security"],
+    "benefit_type": "service",
+    "financial_benefit_summary": "Zero-fare travel on eligible state ordinary buses across Punjab",
+    "eligibility_summary": "Women and girl students residing in Punjab.",
+    "application_procedure": ["Carry valid Punjab residence proof while boarding eligible government buses"],
+    "application_mode": "offline",
+    "official_application_url": "https://punjab.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["punjab", "women", "free bus", "transport", "travel"],
+    "required_documents": [],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Punjab", "description": "Punjab resident"},
+        {"field": "gender", "operator": "equals", "value": "female", "description": "Women and girl commuters"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "PB_SARBAT_SEHAT",
+    "name": "Mukh Mantri Sehat Bima Yojana / Sarbat Sehat (Punjab)",
+    "name_ta": "சர்பத் சேஹத் மருத்துவக் காப்பீடு (பஞ்சாப்)",
+    "name_hi": "सरबत सेहत बीमा योजना (पंजाब)",
+    "short_description": "Cashless family health insurance scheme covering secondary & tertiary hospitalization in Punjab.",
+    "description": "State health insurance initiative offering cashless medical treatment at empanelled public and private hospitals for eligible families in Punjab. Verify latest card enrollment guidelines at punjab.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Punjab",
+    "ministry": "Government of Punjab",
+    "department": "Health & Family Welfare Department",
+    "target_beneficiaries": ["economically_disadvantaged", "farmer", "daily_wage_worker", "senior_citizen"],
+    "categories": ["healthcare", "insurance", "social-security"],
+    "benefit_type": "insurance",
+    "financial_benefit_summary": "Cashless hospitalization cover — verify notified annual limit on punjab.gov.in",
+    "eligibility_summary": "Eligible Punjab families under state smart ration / farmer / worker registries.",
+    "application_procedure": ["Verify family eligibility at nearest Sewa Kendra or empanelled hospital kiosk"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://punjab.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["punjab", "health", "insurance", "sarbat sehat", "hospital"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "Smart Ration Card", "is_mandatory": true, "issuing_authority": "Food & Civil Supplies"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Punjab", "description": "Punjab resident"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "PB_GHAR_GHAR_ROZGAR",
+    "name": "Ghar Ghar Rozgar & Karobar Mission (Punjab)",
+    "name_ta": "கர் கர் ரோஜ்கார் வேலைவாய்ப்பு திட்டம் (பஞ்சாப்)",
+    "name_hi": "घर घर रोजगार एवं कारोबार मिशन (पंजाब)",
+    "short_description": "State employment exchange, job fairs, skill training, and self-employment support for Punjab youth.",
+    "description": "Connects job seekers in Punjab with private/public job fairs, career counselling, skill courses, and entrepreneurship facilitation through District Bureaus of Employment & Enterprises.",
+    "government_level": "state",
+    "applicable_state": "Punjab",
+    "ministry": "Government of Punjab",
+    "department": "Employment Generation, Skill Development & Training",
+    "target_beneficiaries": ["unemployed_graduate", "student", "entrepreneur"],
+    "categories": ["employment", "skill-development"],
+    "benefit_type": "service",
+    "financial_benefit_summary": "Free job matching, career counselling & skill training access",
+    "eligibility_summary": "Job seekers and aspiring entrepreneurs residing in Punjab.",
+    "application_procedure": ["Register on the official Punjab Ghar Ghar Rozgar portal or District Bureau"],
+    "application_mode": "online",
+    "official_application_url": "https://punjab.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["punjab", "employment", "jobs", "unemployed", "skill", "career"],
+    "required_documents": [
+      {"doc_type": "marksheet", "doc_name": "Latest Education Certificate", "is_mandatory": false, "issuing_authority": "Board / University"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Punjab", "description": "Punjab resident"},
+        {"field": "employment_status", "operator": "equals", "value": "unemployed", "description": "Seeking employment"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "AP_TALLIKI_VANDANAM",
+    "name": "Talliki Vandanam Scheme (Andhra Pradesh)",
+    "name_ta": "தல்லிகி வந்தனம் கல்வி உதவித்தொகை (ஆந்திரப் பிரதேசம்)",
+    "name_hi": "तल्लिकि वंदनम योजना (आंध्र प्रदेश)",
+    "short_description": "Annual financial assistance reference supporting school-going children's education in Andhra Pradesh.",
+    "description": "Andhra Pradesh education support programme providing annual DBT assistance to eligible mothers/guardians to encourage school enrollment and retention across Classes 1–12. Verify current rules and schedule at ap.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Andhra Pradesh",
+    "ministry": "Government of Andhra Pradesh",
+    "department": "School Education Department",
+    "target_beneficiaries": ["student", "economically_disadvantaged"],
+    "categories": ["education", "women-and-child-development", "financial-assistance"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Verify current annual school education grant at ap.gov.in",
+    "eligibility_summary": "Eligible Andhra Pradesh resident families with children enrolled in Classes 1–12.",
+    "application_procedure": ["Verify household and attendance records via local Grama / Ward Sachivalayam"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.ap.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["andhra pradesh", "education", "school", "mother", "student"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "AP Rice / Family Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"},
+      {"doc_type": "bank_passbook", "doc_name": "Mother/Guardian Bank Account", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Andhra Pradesh", "description": "Andhra Pradesh resident"},
+        {"field": "is_student", "operator": "equals", "value": true, "description": "Enrolled student"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "AP_NTR_BHAROSA",
+    "name": "NTR Bharosa Social Security Pension Scheme (AP)",
+    "name_ta": "என்டிஆர் பரோசா ஓய்வூதியத் திட்டம் (ஆந்திரப் பிரதேசம்)",
+    "name_hi": "एनटीआर भरोसा सामाजिक सुरक्षा पेंशन योजना (आंध्र प्रदेश)",
+    "short_description": "Monthly social security pension for senior citizens, widows, and persons with disabilities in AP.",
+    "description": "Andhra Pradesh flagship monthly pension scheme delivered through Grama/Ward Sachivalayams covering old age, widow, weaver, fisherman, and differently abled beneficiaries. Verify category-wise amounts at ap.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Andhra Pradesh",
+    "ministry": "Government of Andhra Pradesh",
+    "department": "SERP / Panchayat Raj & Rural Development",
+    "target_beneficiaries": ["senior_citizen", "person_with_disability", "economically_disadvantaged"],
+    "categories": ["pension", "senior-citizen-welfare", "disability-welfare", "social-security"],
+    "benefit_type": "pension",
+    "financial_benefit_summary": "Verify current monthly pension tier per category at ap.gov.in",
+    "eligibility_summary": "Eligible AP senior citizens (60+), widows, or persons with disabilities from low-income families.",
+    "application_procedure": ["Apply through your local Grama / Ward Sachivalayam"],
+    "application_mode": "offline",
+    "official_application_url": "https://www.ap.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["andhra pradesh", "pension", "senior", "disability", "ntr bharosa"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "AP Rice / Priority Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Andhra Pradesh", "description": "Andhra Pradesh resident"},
+        {
+          "operator": "OR",
+          "conditions": [
+            {"field": "age", "operator": "greater_than_or_equal", "value": 60, "description": "Senior citizen aged 60+"},
+            {"field": "has_disability", "operator": "equals", "value": true, "description": "Person with disability"}
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "AP_NTR_VAIDYA_SEVA",
+    "name": "Dr. NTR Vaidya Seva Health Assurance (Andhra Pradesh)",
+    "name_ta": "டாக்டர் என்டிஆர் வைத்திய சேவா மருத்துவக் காப்பீடு (AP)",
+    "name_hi": "डॉ. एनटीआर वैद्य सेवा स्वास्थ्य बीमा (आंध्र प्रदेश)",
+    "short_description": "Flagship cashless hospitalization scheme for eligible families across Andhra Pradesh.",
+    "description": "Offers cashless secondary and tertiary medical treatment at network hospitals across Andhra Pradesh and partner cities for eligible Rice Card families. Verify current coverage cap at ap.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Andhra Pradesh",
+    "ministry": "Government of Andhra Pradesh",
+    "department": "Health, Medical & Family Welfare Department",
+    "target_beneficiaries": ["economically_disadvantaged", "senior_citizen", "rural_citizen"],
+    "categories": ["healthcare", "insurance", "social-security"],
+    "benefit_type": "insurance",
+    "financial_benefit_summary": "Cashless family hospitalization — verify current annual limit at ap.gov.in",
+    "eligibility_summary": "Eligible Andhra Pradesh families holding notified Rice / health cards.",
+    "application_procedure": ["Approach an empanelled hospital Aarogya Mitra helpdesk"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.ap.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["andhra pradesh", "health", "insurance", "hospital", "vaidya seva"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "AP Rice / Health Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Andhra Pradesh", "description": "Andhra Pradesh resident"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "AP_DEEPAM_2",
+    "name": "Deepam-2 Free LPG Cylinder Scheme (Andhra Pradesh)",
+    "name_ta": "தீபம்-2 இலவச எல்பிஜி சிலிண்டர் திட்டம் (ஆந்திரப் பிரதேசம்)",
+    "name_hi": "दीपम-2 निःशुल्क एलपीजी सिलेंडर योजना (आंध्र प्रदेश)",
+    "short_description": "Subsidized domestic LPG cylinder refills for eligible families in Andhra Pradesh.",
+    "description": "Supports eligible Andhra Pradesh households with clean cooking fuel through reimbursed LPG cylinder refills per year. Confirm exact refill count and booking procedures at ap.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Andhra Pradesh",
+    "ministry": "Government of Andhra Pradesh",
+    "department": "Consumer Affairs, Food & Civil Supplies Department",
+    "target_beneficiaries": ["economically_disadvantaged", "rural_citizen", "women_entrepreneur"],
+    "categories": ["subsidy", "food-security", "women-and-child-development"],
+    "benefit_type": "subsidy",
+    "financial_benefit_summary": "Verify subsidized annual LPG cylinder refill entitlement at ap.gov.in",
+    "eligibility_summary": "Eligible Andhra Pradesh households holding active domestic LPG connection and Rice Card.",
+    "application_procedure": ["Verify eligibility through your LPG distributor / Grama Sachivalayam"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.ap.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["andhra pradesh", "lpg", "gas", "cylinder", "deepam", "subsidy"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "AP Rice Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Andhra Pradesh", "description": "Andhra Pradesh resident"},
+        {"field": "has_bpl_card", "operator": "equals", "value": true, "description": "Eligible priority/Rice Card household"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TS_MAHALAKSHMI_BUS",
+    "name": "Mahalakshmi Scheme (Free Bus Travel for Women – Telangana)",
+    "name_ta": "மகாலட்சுமி மகளிர் இலவச பேருந்து பயணம் (தெலங்கானா)",
+    "name_hi": "महालक्ष्मी योजना – महिलाओं के लिए निःशुल्क बस यात्रा (तेलंगाना)",
+    "short_description": "Zero-fare travel for women, girls, and eligible commuters on TGSRTC ordinary/express buses across Telangana.",
+    "description": "Telangana public transport guarantee providing free travel on eligible TGSRTC Palle Velugu and Express buses for women domiciled in Telangana. Verify current ticket norms at telangana.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Telangana",
+    "ministry": "Government of Telangana",
+    "department": "Transport Department (TGSRTC)",
+    "target_beneficiaries": ["women_entrepreneur", "student", "daily_wage_worker", "senior_citizen"],
+    "categories": ["women-and-child-development", "social-security"],
+    "benefit_type": "service",
+    "financial_benefit_summary": "Zero-fare travel on eligible TGSRTC ordinary & express buses",
+    "eligibility_summary": "Women and girl residents of Telangana.",
+    "application_procedure": ["Board eligible TGSRTC bus with valid Telangana residence proof and receive zero-fare ticket"],
+    "application_mode": "offline",
+    "official_application_url": "https://www.telangana.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["telangana", "women", "free bus", "mahalakshmi", "tgsrtc", "transport"],
+    "required_documents": [],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Telangana", "description": "Telangana resident"},
+        {"field": "gender", "operator": "equals", "value": "female", "description": "Women and girl commuters"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TS_RYTHU_BHAROSA",
+    "name": "Rythu Bharosa Investment Support Scheme (Telangana)",
+    "name_ta": "ரைத்து பரோசா விவசாய முதலீட்டு உதவி (தெலங்கானா)",
+    "name_hi": "रायथु भरोसा कृषि निवेश सहायता योजना (तेलंगाना)",
+    "short_description": "Seasonal agricultural investment support for eligible farmers and cultivable land in Telangana.",
+    "description": "Telangana farmer support initiative providing per-acre seasonal investment assistance for Kharif and Rabi crop cycles. Verify latest guidelines and eligible land rules at telangana.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Telangana",
+    "ministry": "Government of Telangana",
+    "department": "Agriculture & Cooperation Department",
+    "target_beneficiaries": ["farmer", "rural_citizen"],
+    "categories": ["agriculture", "financial-assistance", "rural-development"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Verify current per-acre seasonal DBT support at telangana.gov.in",
+    "eligibility_summary": "Telangana farmers holding cultivable agricultural land / eligible beneficiary status.",
+    "application_procedure": ["Verify pattadar passbook and bank details through local Agriculture Extension Officer (AEO)"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.telangana.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["telangana", "farmer", "rythu bharosa", "agriculture", "land"],
+    "required_documents": [
+      {"doc_type": "land_ownership", "doc_name": "Pattadar Passbook / Land Record", "is_mandatory": true, "issuing_authority": "Revenue Dept"},
+      {"doc_type": "bank_passbook", "doc_name": "DBT Bank Account", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Telangana", "description": "Telangana resident"},
+        {"field": "owns_agricultural_land", "operator": "equals", "value": true, "description": "Cultivable agricultural landholder"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TS_GRUHA_JYOTHI",
+    "name": "Gruha Jyothi Free Electricity Scheme (Telangana)",
+    "name_ta": "கிருஹ ஜோதி இலவச மின்சாரத் திட்டம் (தெலங்கானா)",
+    "name_hi": "गृह ज्योति निःशुल्क बिजली योजना (तेलंगाना)",
+    "short_description": "Subsidized domestic electricity relief for eligible low-consumption households in Telangana.",
+    "description": "Telangana household energy welfare guarantee providing electricity bill relief for eligible domestic consumers holding white ration cards within notified monthly unit caps. Verify rules at telangana.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Telangana",
+    "ministry": "Government of Telangana",
+    "department": "Energy Department",
+    "target_beneficiaries": ["economically_disadvantaged", "rural_citizen", "housing_seeker"],
+    "categories": ["subsidy", "financial-assistance", "environment"],
+    "benefit_type": "subsidy",
+    "financial_benefit_summary": "Domestic electricity subsidy up to notified unit cap — verify at telangana.gov.in",
+    "eligibility_summary": "Eligible Telangana households with valid domestic meter and white ration card.",
+    "application_procedure": ["Submit application at Praja Palana / local municipal or MeeSeva centre"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.telangana.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["telangana", "electricity", "gruha jyothi", "subsidy", "power"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "Telangana White Ration Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Telangana", "description": "Telangana resident"},
+        {"field": "has_bpl_card", "operator": "equals", "value": true, "description": "White / priority ration card holder"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TS_AAROGYASRI",
+    "name": "Rajiv Aarogyasri Health Insurance Scheme (Telangana)",
+    "name_ta": "ராஜீவ் ஆரோக்கியஸ்ரீ மருத்துவக் காப்பீடு (தெலங்கானா)",
+    "name_hi": "राजीव आरोग्यश्री स्वास्थ्य बीमा योजना (तेलंगाना)",
+    "short_description": "Flagship cashless hospitalization health scheme for eligible families in Telangana.",
+    "description": "Covers cashless surgical and serious-illness hospital care at empanelled network hospitals across Telangana for eligible white ration card families. Confirm exact coverage ceiling at telangana.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Telangana",
+    "ministry": "Government of Telangana",
+    "department": "Aarogyasri Health Care Trust",
+    "target_beneficiaries": ["economically_disadvantaged", "senior_citizen", "rural_citizen"],
+    "categories": ["healthcare", "insurance", "social-security"],
+    "benefit_type": "insurance",
+    "financial_benefit_summary": "Cashless family hospitalization cover — verify current annual limit at telangana.gov.in",
+    "eligibility_summary": "Eligible Telangana families holding valid white ration / health cards.",
+    "application_procedure": ["Visit an empanelled hospital Aarogyamitra desk with valid ration card"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.telangana.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["telangana", "health", "insurance", "aarogyasri", "hospital"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "Telangana White Ration Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Telangana", "description": "Telangana resident"},
+        {"field": "has_bpl_card", "operator": "equals", "value": true, "description": "White / priority ration card"}
+      ]
+    }
+  }
+]

@@ -1,0 +1,1363 @@
+[
+  {
+    "scheme_code": "DEMO_EDU_001",
+    "name": "Tamil Nadu First-Gen Engineering Merit Stipend",
+    "name_ta": "தமிழ்நாடு முதல் பட்டதாரி பொறியியல் உதவித்தொகை",
+    "name_hi": "तमिलनाडु प्रथम पीढ़ी इंजीनियरिंग छात्रवृत्ति",
+    "short_description": "Reference scheme for testing first-generation undergraduate engineering student eligibility rules.",
+    "description": "curated reference RECORD — NOT AN OFFICIAL GOVERNMENT SCHEME. Created solely to test JanMitra AI's deterministic eligibility engine, boundary income checks (INR 2,50,000), age bands (18–25), and explainable breakdowns.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Demo Higher Education Cell",
+    "department": "Central & State Scheme Records",
+    "target_beneficiaries": [
+      "student"
+    ],
+    "categories": [
+      "education",
+      "financial-assistance"
+    ],
+    "benefit_type": "scholarship",
+    "financial_benefit_summary": "Illustrative ₹15,000/year stipend",
+    "non_financial_benefits": [
+      "Mentorship workshop access"
+    ],
+    "eligibility_summary": "TN resident, student, age 18–25, family income strictly below ₹2,50,000, first-generation graduate.",
+    "exclusions": [
+      "Must not already receive DEMO_EDU_002"
+    ],
+    "mutually_exclusive_with": [
+      "DEMO_EDU_002"
+    ],
+    "application_procedure": [
+      "Prepare income and bonafide certificates",
+      "Submit reference test application"
+    ],
+    "application_mode": "online",
+    "official_application_url": null,
+    "closing_date_offset_days": 22,
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "student",
+      "engineering",
+      "first graduate",
+      "tamil nadu",
+      "scholarship"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "income_certificate",
+        "doc_name": "Income Certificate",
+        "is_mandatory": true,
+        "issuing_authority": "Revenue Dept (Demo)"
+      },
+      {
+        "doc_type": "bonafide_certificate",
+        "doc_name": "Bonafide Certificate",
+        "is_mandatory": true,
+        "issuing_authority": "College (Demo)"
+      },
+      {
+        "doc_type": "first_graduate_certificate",
+        "doc_name": "First Graduate Certificate",
+        "is_mandatory": true,
+        "issuing_authority": "Tahsildar (Demo)"
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "age",
+          "operator": "between",
+          "value": [
+            18,
+            25
+          ],
+          "description": "Applicant age must be between 18 and 25 years"
+        },
+        {
+          "field": "annual_family_income",
+          "operator": "less_than",
+          "value": 250000,
+          "description": "Annual family income must be strictly below ₹2,50,000"
+        },
+        {
+          "field": "state",
+          "operator": "equals",
+          "value": "Tamil Nadu",
+          "description": "Must reside in Tamil Nadu"
+        },
+        {
+          "field": "is_student",
+          "operator": "equals",
+          "value": true,
+          "description": "Must be a currently enrolled student"
+        },
+        {
+          "field": "first_generation_graduate",
+          "operator": "equals",
+          "value": true,
+          "description": "Must be a first-generation graduate"
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_EDU_002",
+    "name": "National Research & Innovation Fellowship",
+    "name_ta": "தேசிய ஆராய்ச்சி மற்றும் புத்தாக்க உதவித்தொகை",
+    "name_hi": "राष्ट्रीय अनुसंधान एवं नवाचार फेलोशिप",
+    "short_description": "Reference fellowship for postgraduate/final-year STEM students (mutually exclusive with DEMO_EDU_001).",
+    "description": "curated reference RECORD — Used to test mutual exclusivity, OR conditions, and income boundary tests.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Demo Science & Tech Dept",
+    "department": "Central & State Scheme Records",
+    "target_beneficiaries": [
+      "student"
+    ],
+    "categories": [
+      "education",
+      "skill-development"
+    ],
+    "benefit_type": "scholarship",
+    "financial_benefit_summary": "Illustrative ₹25,000/year grant",
+    "eligibility_summary": "Student aged 20–30, engineering or postgraduate, income <= ₹5,00,000.",
+    "mutually_exclusive_with": [
+      "DEMO_EDU_001"
+    ],
+    "application_mode": "online",
+    "closing_date_offset_days": 45,
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "student",
+      "research",
+      "engineering",
+      "postgraduate"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "bonafide_certificate",
+        "doc_name": "Bonafide Certificate",
+        "is_mandatory": true
+      },
+      {
+        "doc_type": "marksheet",
+        "doc_name": "Latest Marksheet",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "is_student",
+          "operator": "equals",
+          "value": true
+        },
+        {
+          "field": "age",
+          "operator": "between",
+          "value": [
+            20,
+            30
+          ]
+        },
+        {
+          "field": "annual_family_income",
+          "operator": "less_than_or_equal",
+          "value": 500000
+        },
+        {
+          "operator": "OR",
+          "conditions": [
+            {
+              "field": "education_stream",
+              "operator": "equals",
+              "value": "engineering"
+            },
+            {
+              "field": "education_level",
+              "operator": "equals",
+              "value": "postgraduate"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_EDU_003",
+    "name": "Rural School Laptop Support Grant",
+    "short_description": "Reference scheme for rural higher secondary and diploma students.",
+    "description": "curated reference RECORD for testing rural + income + education combinations.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Demo School Tech Cell",
+    "target_beneficiaries": [
+      "student",
+      "rural_citizen"
+    ],
+    "categories": [
+      "education",
+      "rural-development"
+    ],
+    "benefit_type": "subsidy",
+    "financial_benefit_summary": "Illustrative subsidized device grant",
+    "application_mode": "online",
+    "closing_date_offset_days": 14,
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "rural",
+      "laptop",
+      "student",
+      "tamil nadu"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "residence_certificate",
+        "doc_name": "Rural Residence Certificate",
+        "is_mandatory": true
+      },
+      {
+        "doc_type": "income_certificate",
+        "doc_name": "Income Certificate",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "state",
+          "operator": "equals",
+          "value": "Tamil Nadu"
+        },
+        {
+          "field": "residence_type",
+          "operator": "equals",
+          "value": "rural"
+        },
+        {
+          "field": "is_student",
+          "operator": "equals",
+          "value": true
+        },
+        {
+          "field": "annual_family_income",
+          "operator": "less_than_or_equal",
+          "value": 200000
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_AGR_001",
+    "name": "Smallholder Drip Irrigation Subsidy",
+    "short_description": "Reference agriculture subsidy for small farmers owning up to 5 acres.",
+    "description": "curated reference RECORD for testing land area numeric threshold checks.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Demo Agriculture Cell",
+    "target_beneficiaries": [
+      "farmer",
+      "rural_citizen"
+    ],
+    "categories": [
+      "agriculture",
+      "environment"
+    ],
+    "benefit_type": "subsidy",
+    "financial_benefit_summary": "Illustrative 75% drip-kit subsidy",
+    "application_mode": "hybrid",
+    "closing_date_offset_days": 60,
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "farmer",
+      "irrigation",
+      "water",
+      "land"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "land_ownership",
+        "doc_name": "Patta / Chitta",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "state",
+          "operator": "equals",
+          "value": "Tamil Nadu"
+        },
+        {
+          "field": "owns_agricultural_land",
+          "operator": "equals",
+          "value": true
+        },
+        {
+          "field": "land_area_acres",
+          "operator": "less_than_or_equal",
+          "value": 5
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_AGR_002",
+    "name": "Organic Farming Input Grant",
+    "short_description": "Reference central grant encouraging chemical-free farming.",
+    "description": "curated reference RECORD.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Demo Agri Innovation",
+    "target_beneficiaries": [
+      "farmer"
+    ],
+    "categories": [
+      "agriculture",
+      "environment"
+    ],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Illustrative ₹8,000/acre input grant",
+    "application_mode": "online",
+    "closing_date_offset_days": 90,
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "organic",
+      "farmer",
+      "environment"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "land_ownership",
+        "doc_name": "Land Ownership Record",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "occupation",
+          "operator": "equals",
+          "value": "farmer"
+        },
+        {
+          "field": "owns_agricultural_land",
+          "operator": "equals",
+          "value": true
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_WOM_001",
+    "name": "Women Micro-Enterprise Seed Fund",
+    "short_description": "Reference seed grant for women entrepreneurs starting or scaling small businesses.",
+    "description": "curated reference RECORD testing combined gender + business + income logic.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Demo Women Entrepreneurship Cell",
+    "target_beneficiaries": [
+      "women_entrepreneur",
+      "small_business_owner"
+    ],
+    "categories": [
+      "women-and-child-development",
+      "entrepreneurship"
+    ],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Illustrative ₹50,000 seed grant",
+    "application_mode": "online",
+    "closing_date_offset_days": 30,
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "women",
+      "entrepreneur",
+      "business",
+      "startup"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "income_certificate",
+        "doc_name": "Income Certificate",
+        "is_mandatory": true
+      },
+      {
+        "doc_type": "bank_passbook",
+        "doc_name": "Business Bank Account",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "state",
+          "operator": "equals",
+          "value": "Tamil Nadu"
+        },
+        {
+          "field": "gender",
+          "operator": "equals",
+          "value": "female"
+        },
+        {
+          "field": "owns_business",
+          "operator": "equals",
+          "value": true
+        },
+        {
+          "field": "annual_family_income",
+          "operator": "less_than_or_equal",
+          "value": 400000
+        },
+        {
+          "field": "age",
+          "operator": "between",
+          "value": [
+            18,
+            55
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_SHG_001",
+    "name": "SHG Digital Market Onboarding Grant",
+    "short_description": "Reference grant helping women Self-Help Groups sell products online.",
+    "description": "curated reference RECORD.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Demo Rural Livelihoods",
+    "target_beneficiaries": [
+      "self_help_group",
+      "women_entrepreneur"
+    ],
+    "categories": [
+      "rural-development",
+      "entrepreneurship",
+      "skill-development"
+    ],
+    "benefit_type": "subsidy",
+    "financial_benefit_summary": "Illustrative packaging & e-commerce onboarding kit",
+    "application_mode": "online",
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "shg",
+      "women",
+      "digital",
+      "ecommerce"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "bank_passbook",
+        "doc_name": "SHG Bank Passbook",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "is_shg_member",
+          "operator": "equals",
+          "value": true
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_EMP_001",
+    "name": "Unemployed Graduate Tech Apprenticeship",
+    "short_description": "Reference paid apprenticeship stipend for unemployed graduates in Tamil Nadu.",
+    "description": "curated reference RECORD.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Demo Youth Employment Board",
+    "target_beneficiaries": [
+      "unemployed_graduate"
+    ],
+    "categories": [
+      "employment",
+      "skill-development"
+    ],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Illustrative ₹9,000/month stipend for 6 months",
+    "application_mode": "online",
+    "closing_date_offset_days": 18,
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "unemployed",
+      "graduate",
+      "apprenticeship",
+      "job"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "marksheet",
+        "doc_name": "Degree Marksheet",
+        "is_mandatory": true
+      },
+      {
+        "doc_type": "residence_certificate",
+        "doc_name": "TN Residence Proof",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "state",
+          "operator": "equals",
+          "value": "Tamil Nadu"
+        },
+        {
+          "field": "employment_status",
+          "operator": "equals",
+          "value": "unemployed"
+        },
+        {
+          "field": "education_level",
+          "operator": "in",
+          "value": [
+            "undergraduate",
+            "postgraduate",
+            "diploma"
+          ]
+        },
+        {
+          "field": "age",
+          "operator": "between",
+          "value": [
+            21,
+            35
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_SEN_001",
+    "name": "Senior Citizen Annual Health Screening Pass",
+    "short_description": "Reference preventive health screening pass for citizens aged 60+.",
+    "description": "curated reference RECORD.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Demo Senior Welfare Board",
+    "target_beneficiaries": [
+      "senior_citizen"
+    ],
+    "categories": [
+      "senior-citizen-welfare",
+      "healthcare"
+    ],
+    "benefit_type": "service",
+    "financial_benefit_summary": "Free annual preventive check-up vouchers",
+    "application_mode": "hybrid",
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "senior",
+      "health",
+      "checkup",
+      "elderly"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "residence_certificate",
+        "doc_name": "Age & Address Proof",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "age",
+          "operator": "greater_than_or_equal",
+          "value": 60
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_SEN_002",
+    "name": "Senior Assistive Care Home-Support Grant",
+    "short_description": "Reference grant for low-income seniors aged 65+ living alone or needing care.",
+    "description": "curated reference RECORD.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Demo Senior Care Cell",
+    "target_beneficiaries": [
+      "senior_citizen",
+      "economically_disadvantaged"
+    ],
+    "categories": [
+      "senior-citizen-welfare",
+      "social-security"
+    ],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Illustrative ₹1,500/month care grant",
+    "application_mode": "offline",
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "senior",
+      "care",
+      "pension"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "income_certificate",
+        "doc_name": "Income Certificate",
+        "is_mandatory": true
+      },
+      {
+        "doc_type": "ration_card",
+        "doc_name": "Family Ration Card",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "state",
+          "operator": "equals",
+          "value": "Tamil Nadu"
+        },
+        {
+          "field": "age",
+          "operator": "greater_than_or_equal",
+          "value": 65
+        },
+        {
+          "field": "annual_family_income",
+          "operator": "less_than",
+          "value": 180000
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_DIS_001",
+    "name": "Assistive Technology & Mobility Aid Grant",
+    "short_description": "Reference grant providing wheelchairs, hearing aids, or screen-reader devices.",
+    "description": "curated reference RECORD.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Demo Inclusion Mission",
+    "target_beneficiaries": [
+      "person_with_disability"
+    ],
+    "categories": [
+      "disability-welfare",
+      "healthcare"
+    ],
+    "benefit_type": "subsidy",
+    "financial_benefit_summary": "Illustrative assistive device grant up to ₹20,000",
+    "application_mode": "hybrid",
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "disability",
+      "assistive",
+      "wheelchair",
+      "device"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "disability_certificate",
+        "doc_name": "Disability Certificate (40%+)",
+        "is_mandatory": true
+      },
+      {
+        "doc_type": "income_certificate",
+        "doc_name": "Income Certificate",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "has_disability",
+          "operator": "equals",
+          "value": true
+        },
+        {
+          "field": "disability_percentage",
+          "operator": "greater_than_or_equal",
+          "value": 40
+        },
+        {
+          "field": "annual_family_income",
+          "operator": "less_than_or_equal",
+          "value": 300000
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_HOU_001",
+    "name": "First-Home Interest Subsidy (Low-Income)",
+    "short_description": "Reference housing loan interest subsidy for families without a pucca house.",
+    "description": "curated reference RECORD.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Demo Affordable Housing Board",
+    "target_beneficiaries": [
+      "housing_seeker",
+      "economically_disadvantaged"
+    ],
+    "categories": [
+      "housing",
+      "financial-assistance"
+    ],
+    "benefit_type": "subsidy",
+    "financial_benefit_summary": "Illustrative interest subvention",
+    "application_mode": "online",
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "housing",
+      "loan",
+      "subsidy",
+      "home"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "income_certificate",
+        "doc_name": "Income Certificate",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "owns_house",
+          "operator": "equals",
+          "value": false
+        },
+        {
+          "field": "annual_family_income",
+          "operator": "less_than_or_equal",
+          "value": 300000
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_LAB_001",
+    "name": "Construction & Daily-Wage Safety Kit Grant",
+    "short_description": "Reference safety equipment and accident-cover package for daily-wage workers.",
+    "description": "curated reference RECORD.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Demo Labour Welfare Board",
+    "target_beneficiaries": [
+      "daily_wage_worker"
+    ],
+    "categories": [
+      "employment",
+      "insurance",
+      "social-security"
+    ],
+    "benefit_type": "service",
+    "financial_benefit_summary": "Free safety gear & wellness check",
+    "application_mode": "offline",
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "worker",
+      "daily wage",
+      "safety"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "residence_certificate",
+        "doc_name": "Residence Proof",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "state",
+          "operator": "equals",
+          "value": "Tamil Nadu"
+        },
+        {
+          "field": "occupation",
+          "operator": "equals",
+          "value": "daily_wage_worker"
+        },
+        {
+          "field": "age",
+          "operator": "between",
+          "value": [
+            18,
+            60
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_EXCL_001",
+    "name": "Low-Income Household Emergency Relief",
+    "short_description": "Reference scheme specifically demonstrating exclusion rules (excludes high-income earners).",
+    "description": "curated reference RECORD testing deterministic NOT and exclusion_rule_json evaluation.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Demo Relief Fund",
+    "target_beneficiaries": [
+      "economically_disadvantaged"
+    ],
+    "categories": [
+      "food-security",
+      "financial-assistance"
+    ],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Illustrative emergency relief stipend",
+    "application_mode": "online",
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "bpl",
+      "emergency",
+      "exclusion-test"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "ration_card",
+        "doc_name": "Priority / BPL Card",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "has_bpl_card",
+          "operator": "equals",
+          "value": true
+        }
+      ]
+    },
+    "exclusion_rule_json": {
+      "operator": "OR",
+      "conditions": [
+        {
+          "field": "annual_family_income",
+          "operator": "greater_than",
+          "value": 300000,
+          "description": "Income exceeds ₹3,00,000 relief cap"
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_EXP_001",
+    "name": "Expired 2024 Festival Artisan Grant",
+    "short_description": "reference expired scheme used to verify closed-window handling in eligibility engine and admin dashboard.",
+    "description": "curated reference RECORD intentionally marked expired so JanMitra AI demonstrates accurate rejection of closed/outdated schemes.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Demo Archive Cell",
+    "target_beneficiaries": [
+      "daily_wage_worker",
+      "small_business_owner"
+    ],
+    "categories": [
+      "entrepreneurship"
+    ],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Expired illustrative grant",
+    "application_mode": "online",
+    "closing_date_offset_days": -30,
+    "status": "expired",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "expired",
+      "archive"
+    ],
+    "required_documents": [],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "state",
+          "operator": "equals",
+          "value": "Tamil Nadu"
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_MSME_001",
+    "name": "Rural Small-Shop Solar Lighting Subsidy",
+    "short_description": "Reference clean-energy subsidy for rural micro-retailers.",
+    "description": "curated reference RECORD.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Demo Green MSME Cell",
+    "target_beneficiaries": [
+      "small_business_owner",
+      "rural_citizen"
+    ],
+    "categories": [
+      "environment",
+      "entrepreneurship",
+      "rural-development"
+    ],
+    "benefit_type": "subsidy",
+    "financial_benefit_summary": "Illustrative 50% solar kit subsidy",
+    "application_mode": "online",
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "solar",
+      "shop",
+      "business",
+      "rural"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "residence_certificate",
+        "doc_name": "Rural Address Proof",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "owns_business",
+          "operator": "equals",
+          "value": true
+        },
+        {
+          "field": "residence_type",
+          "operator": "equals",
+          "value": "rural"
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_ENV_001",
+    "name": "Rainwater Harvesting Home Incentive",
+    "short_description": "Reference incentive for households installing rainwater harvesting pits.",
+    "description": "curated reference RECORD.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Demo Water Conservation Cell",
+    "target_beneficiaries": [
+      "housing_seeker",
+      "rural_citizen"
+    ],
+    "categories": [
+      "environment",
+      "housing"
+    ],
+    "benefit_type": "subsidy",
+    "financial_benefit_summary": "Illustrative ₹5,000 conservation rebate",
+    "application_mode": "online",
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "water",
+      "rainwater",
+      "environment",
+      "tamil nadu"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "residence_certificate",
+        "doc_name": "House Ownership Proof",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "state",
+          "operator": "equals",
+          "value": "Tamil Nadu"
+        },
+        {
+          "field": "owns_house",
+          "operator": "equals",
+          "value": true
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_SKL_001",
+    "name": "AI & Digital Literacy Boot-Camp Voucher",
+    "short_description": "Reference voucher for free AI & digital skills training for youth aged 18–28.",
+    "description": "curated reference RECORD.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Demo Digital Skills Mission",
+    "target_beneficiaries": [
+      "student",
+      "unemployed_graduate"
+    ],
+    "categories": [
+      "skill-development",
+      "education"
+    ],
+    "benefit_type": "service",
+    "financial_benefit_summary": "100% training fee waiver voucher",
+    "application_mode": "online",
+    "closing_date_offset_days": 10,
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "ai",
+      "digital",
+      "coding",
+      "student",
+      "unemployed"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "marksheet",
+        "doc_name": "Latest Marksheet",
+        "is_mandatory": false
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "age",
+          "operator": "between",
+          "value": [
+            18,
+            28
+          ]
+        },
+        {
+          "operator": "OR",
+          "conditions": [
+            {
+              "field": "is_student",
+              "operator": "equals",
+              "value": true
+            },
+            {
+              "field": "employment_status",
+              "operator": "equals",
+              "value": "unemployed"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_NUT_001",
+    "name": "Maternal & Infant Nutrition Basket",
+    "short_description": "Reference nutrition kit support for eligible low-income women.",
+    "description": "curated reference RECORD.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Demo Nutrition Board",
+    "target_beneficiaries": [
+      "economically_disadvantaged"
+    ],
+    "categories": [
+      "healthcare",
+      "women-and-child-development",
+      "food-security"
+    ],
+    "benefit_type": "service",
+    "financial_benefit_summary": "Monthly nutrition kit",
+    "application_mode": "offline",
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "nutrition",
+      "women",
+      "health",
+      "food"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "ration_card",
+        "doc_name": "Priority Ration Card",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "state",
+          "operator": "equals",
+          "value": "Tamil Nadu"
+        },
+        {
+          "field": "gender",
+          "operator": "equals",
+          "value": "female"
+        },
+        {
+          "field": "has_bpl_card",
+          "operator": "equals",
+          "value": true
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_KA_TEST",
+    "name": "Karnataka Youth Innovation Fellowship",
+    "short_description": "Reference scheme for another state to verify multi-state scalability & state filtering.",
+    "description": "curated reference RECORD illustrating how JanMitra AI scales cleanly to all Indian states and UTs.",
+    "government_level": "state",
+    "applicable_state": "Karnataka",
+    "ministry": "Demo Karnataka Innovation Cell",
+    "target_beneficiaries": [
+      "student",
+      "entrepreneur"
+    ],
+    "categories": [
+      "education",
+      "entrepreneurship"
+    ],
+    "benefit_type": "scholarship",
+    "financial_benefit_summary": "Illustrative innovation grant",
+    "application_mode": "online",
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "karnataka",
+      "multi-state",
+      "innovation"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "residence_certificate",
+        "doc_name": "Karnataka Residence Proof",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "state",
+          "operator": "equals",
+          "value": "Karnataka"
+        },
+        {
+          "field": "age",
+          "operator": "between",
+          "value": [
+            18,
+            30
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_KL_TEST",
+    "name": "Kerala Coastal Livelihood Assistance",
+    "short_description": "Reference scheme for Kerala demonstrating pan-India schema extensibility.",
+    "description": "curated reference RECORD.",
+    "government_level": "state",
+    "applicable_state": "Kerala",
+    "ministry": "Demo Kerala Fisheries Cell",
+    "target_beneficiaries": [
+      "daily_wage_worker",
+      "rural_citizen"
+    ],
+    "categories": [
+      "employment",
+      "rural-development"
+    ],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Illustrative livelihood stipend",
+    "application_mode": "hybrid",
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "kerala",
+      "coastal",
+      "multi-state"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "residence_certificate",
+        "doc_name": "Kerala Residence Proof",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "state",
+          "operator": "equals",
+          "value": "Kerala"
+        },
+        {
+          "field": "annual_family_income",
+          "operator": "less_than_or_equal",
+          "value": 200000
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_PEN_001",
+    "name": "Informal Sector Micro-Pension Match",
+    "short_description": "Reference matching contribution for low-income workers aged 25–45.",
+    "description": "curated reference RECORD.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Demo Pension Fund",
+    "target_beneficiaries": [
+      "daily_wage_worker",
+      "small_business_owner"
+    ],
+    "categories": [
+      "pension",
+      "social-security"
+    ],
+    "benefit_type": "pension",
+    "financial_benefit_summary": "Illustrative government co-contribution",
+    "application_mode": "online",
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "pension",
+      "worker",
+      "savings"
+    ],
+    "required_documents": [
+      {
+        "doc_type": "bank_passbook",
+        "doc_name": "Bank Passbook",
+        "is_mandatory": true
+      }
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {
+          "field": "age",
+          "operator": "between",
+          "value": [
+            25,
+            45
+          ]
+        },
+        {
+          "field": "annual_family_income",
+          "operator": "less_than_or_equal",
+          "value": 240000
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "DEMO_MAN_001",
+    "name": "Special Artisan Heritage Award (Manual Review)",
+    "short_description": "Reference scheme with no structured rule to verify MANUAL_REVIEW_REQUIRED output.",
+    "description": "curated reference RECORD intentionally lacking an automated rule JSON so manual review pathways are tested.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Demo Heritage Board",
+    "target_beneficiaries": [
+      "entrepreneur",
+      "daily_wage_worker"
+    ],
+    "categories": [
+      "financial-assistance",
+      "social-security"
+    ],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Award judged by committee",
+    "application_mode": "offline",
+    "status": "active",
+    "verification_status": "demo_synthetic",
+    "is_demo": true,
+    "tags": [
+      "demo",
+      "manual-review",
+      "artisan"
+    ],
+    "required_documents": [],
+    "rule_json": null
+  }
+]

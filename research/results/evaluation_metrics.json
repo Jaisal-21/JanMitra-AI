@@ -1,0 +1,51 @@
+{
+  "evaluation_date": "2026-12-22",
+  "dataset_size": 400,
+  "rag_retrieval_metrics": {
+    "recall_at_5": 0.9,
+    "mrr": 0.75
+  },
+  "models": [
+    {
+      "model": "Model A (Keyword Baseline)",
+      "n_profiles": 400,
+      "accuracy_4class": 0.3,
+      "precision_meets": 0.3,
+      "recall_meets": 1.0,
+      "f1_meets": 0.4615,
+      "unsupported_claim_rate": 0.7,
+      "citation_correctness": 0.0,
+      "avg_latency_ms": 0.002,
+      "avg_follow_up_questions": 0.0
+    },
+    {
+      "model": "Model B (RAG-Only, No Rules)",
+      "n_profiles": 400,
+      "accuracy_4class": 0.2,
+      "precision_meets": 0.2222,
+      "recall_meets": 0.6667,
+      "f1_meets": 0.3333,
+      "unsupported_claim_rate": 0.7,
+      "citation_correctness": 1.0,
+      "avg_latency_ms": 22.485,
+      "avg_follow_up_questions": 0.0
+    },
+    {
+      "model": "Model C (Hybrid JanMitra AI)",
+      "n_profiles": 400,
+      "accuracy_4class": 1.0,
+      "precision_meets": 1.0,
+      "recall_meets": 1.0,
+      "f1_meets": 1.0,
+      "unsupported_claim_rate": 0.0,
+      "citation_correctness": 1.0,
+      "avg_latency_ms": 22.037,
+      "avg_follow_up_questions": 0.1
+    }
+  ],
+  "limitations": [
+    "Synthetic benchmark profiles and DEMO rules are used; real-world citizen phrasing noise and scanned OCR errors require human-annotated field testing.",
+    "Model A simulates a non-grounded heuristic baseline rather than a live paid proprietary LLM API.",
+    "Model C's 100% accuracy on recorded JSON rules reflects deterministic rule consistency \u2014 NOT real-world government approval certainty."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "JanMitra AI",
+  "short_name": "JanMitra AI",
+  "description": "Your Personal AI Guide to Government Benefits (Independent Academic Platform)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#123B66",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

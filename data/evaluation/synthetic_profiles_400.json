@@ -1,0 +1,6082 @@
+[
+  {
+    "id": "SYN_000",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 23,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 152097,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_001",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_002",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_003",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_004",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 43,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 1.5,
+      "annual_family_income": 156530
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_005",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 6.9
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_006",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 45,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 353879
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_007",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 605929
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_008",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_009",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Karnataka",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Karnataka asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_010",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 22,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 87811,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_011",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_012",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_013",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_014",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 33,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 1.5,
+      "annual_family_income": 126237
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_015",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 11.4
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_016",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 39,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 172124
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_017",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 695400
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_018",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_019",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Delhi",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Delhi asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_020",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 19,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 81703,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_021",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_022",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_023",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_024",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 38,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 3.6,
+      "annual_family_income": 104597
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_025",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 8.5
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_026",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 28,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 370927
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_027",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 496472
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_028",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_029",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Karnataka",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Karnataka asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_030",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 18,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 174104,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_031",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_032",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_033",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_034",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 50,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 3.2,
+      "annual_family_income": 165791
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_035",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 6.4
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_036",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 36,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 260568
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_037",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 385444
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_038",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_039",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Delhi",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Delhi asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_040",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 18,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 231349,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_041",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_042",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_043",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_044",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 40,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 3.6,
+      "annual_family_income": 66006
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_045",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 12.0
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_046",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 46,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 195861
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_047",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 361833
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_048",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_049",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Kerala",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Kerala asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_050",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 24,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 152869,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_051",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_052",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_053",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_054",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 57,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 3.3,
+      "annual_family_income": 107819
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_055",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 7.5
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_056",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 33,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 174921
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_057",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 671364
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_058",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_059",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Maharashtra",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Maharashtra asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_060",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 23,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 220021,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_061",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_062",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_063",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_064",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 43,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 1.2,
+      "annual_family_income": 109735
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_065",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 8.4
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_066",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 42,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 300397
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_067",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 612002
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_068",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_069",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Kerala",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Kerala asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_070",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 23,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 140043,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_071",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_072",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_073",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_074",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 30,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 4.0,
+      "annual_family_income": 112581
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_075",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 8.4
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_076",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 28,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 359373
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_077",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 617365
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_078",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_079",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Maharashtra",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Maharashtra asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_080",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 19,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 200285,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_081",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_082",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_083",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_084",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 37,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 1.7,
+      "annual_family_income": 92325
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_085",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 12.7
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_086",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 39,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 188876
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_087",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 626491
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_088",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_089",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Delhi",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Delhi asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_090",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 22,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 137493,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_091",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_092",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_093",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_094",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 36,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 2.7,
+      "annual_family_income": 71915
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_095",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 12.8
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_096",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 49,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 148743
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_097",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 400132
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_098",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_099",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Kerala",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Kerala asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_100",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 24,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 180864,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_101",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_102",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_103",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_104",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 52,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 3.1,
+      "annual_family_income": 121348
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_105",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 10.8
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_106",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 39,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 345648
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_107",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 326019
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_108",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_109",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Karnataka",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Karnataka asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_110",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 23,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 109242,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_111",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_112",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_113",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_114",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 46,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 2.4,
+      "annual_family_income": 119470
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_115",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 6.0
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_116",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 45,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 349599
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_117",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 697319
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_118",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_119",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Maharashtra",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Maharashtra asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_120",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 22,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 158235,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_121",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_122",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_123",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_124",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 60,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 3.2,
+      "annual_family_income": 80032
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_125",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 9.4
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_126",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 27,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 261394
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_127",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 598058
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_128",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_129",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Karnataka",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Karnataka asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_130",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 22,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 85105,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_131",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_132",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_133",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_134",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 4.6,
+      "annual_family_income": 175175
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_135",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 14.9
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_136",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 47,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 200612
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_137",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 445541
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_138",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_139",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Karnataka",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Karnataka asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_140",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 19,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 207399,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_141",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_142",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_143",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_144",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 32,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 4.8,
+      "annual_family_income": 129822
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_145",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 12.9
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_146",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 26,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 292949
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_147",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 569184
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_148",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_149",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Kerala",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Kerala asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_150",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 20,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 221373,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_151",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_152",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_153",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_154",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 40,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 3.6,
+      "annual_family_income": 112296
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_155",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 15.0
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_156",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 42,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 217889
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_157",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 549690
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_158",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_159",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Delhi",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Delhi asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_160",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 18,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 96784,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_161",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_162",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_163",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_164",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 49,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 0.6,
+      "annual_family_income": 132603
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_165",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 8.1
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_166",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 29,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 121885
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_167",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 357220
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_168",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_169",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Karnataka",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Karnataka asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_170",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 19,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 166619,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_171",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_172",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_173",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_174",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 32,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 2.8,
+      "annual_family_income": 96500
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_175",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 12.0
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_176",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 28,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 261356
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_177",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 389369
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_178",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_179",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Delhi",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Delhi asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_180",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 19,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 129914,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_181",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_182",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_183",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_184",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 34,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 0.9,
+      "annual_family_income": 116498
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_185",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 9.2
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_186",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 35,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 242427
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_187",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 348401
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_188",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_189",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Karnataka",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Karnataka asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_190",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 18,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 108644,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_191",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_192",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_193",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_194",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 43,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 1.3,
+      "annual_family_income": 130292
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_195",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 10.0
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_196",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 35,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 168100
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_197",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 466037
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_198",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_199",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Delhi",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Delhi asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_200",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 19,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 224264,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_201",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_202",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_203",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_204",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 34,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 0.7,
+      "annual_family_income": 130855
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_205",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 13.5
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_206",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 24,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 362841
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_207",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 443930
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_208",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_209",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Kerala",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Kerala asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_210",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 21,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 136032,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_211",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_212",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_213",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_214",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 53,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 4.5,
+      "annual_family_income": 81579
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_215",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 9.4
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_216",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 34,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 189521
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_217",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 558555
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_218",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_219",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Maharashtra",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Maharashtra asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_220",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 21,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 129780,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_221",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_222",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_223",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_224",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 46,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 1.5,
+      "annual_family_income": 67665
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_225",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 11.2
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_226",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 39,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 135979
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_227",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 484419
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_228",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_229",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Karnataka",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Karnataka asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_230",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 18,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 94910,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_231",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_232",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_233",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_234",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 60,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 0.9,
+      "annual_family_income": 84356
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_235",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 6.6
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_236",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 24,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 297002
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_237",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 443314
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_238",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_239",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Delhi",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Delhi asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_240",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 18,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 101491,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_241",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_242",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_243",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_244",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 54,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 3.4,
+      "annual_family_income": 134085
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_245",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 10.7
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_246",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 30,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 173545
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_247",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 671129
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_248",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_249",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Maharashtra",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Maharashtra asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_250",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 19,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 114308,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_251",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_252",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_253",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_254",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 47,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 2.5,
+      "annual_family_income": 158548
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_255",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 14.4
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_256",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 22,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 240136
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_257",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 645666
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_258",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_259",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Karnataka",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Karnataka asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_260",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 18,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 114722,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_261",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_262",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_263",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_264",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 50,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 4.4,
+      "annual_family_income": 175247
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_265",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 8.2
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_266",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 31,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 161352
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_267",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 549734
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_268",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_269",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Maharashtra",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Maharashtra asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_270",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 22,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 107154,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_271",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_272",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_273",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_274",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 36,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 1.7,
+      "annual_family_income": 176616
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_275",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 7.0
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_276",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 39,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 160749
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_277",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 462788
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_278",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_279",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Maharashtra",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Maharashtra asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_280",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 22,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 133371,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_281",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_282",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_283",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_284",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 44,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 2.7,
+      "annual_family_income": 92914
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_285",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 14.1
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_286",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 49,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 133316
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_287",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 368390
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_288",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_289",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Delhi",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Delhi asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_290",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 24,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 80929,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_291",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_292",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_293",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_294",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 49,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 3.9,
+      "annual_family_income": 143507
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_295",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 14.8
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_296",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 27,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 314309
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_297",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 551649
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_298",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_299",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Delhi",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Delhi asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_300",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 22,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 99724,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_301",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_302",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_303",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_304",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 37,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 2.9,
+      "annual_family_income": 169392
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_305",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 9.3
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_306",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 39,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 158821
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_307",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 545332
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_308",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_309",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Kerala",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Kerala asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_310",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 18,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 90458,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_311",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_312",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_313",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_314",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 50,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 1.4,
+      "annual_family_income": 92706
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_315",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 12.0
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_316",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 33,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 324502
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_317",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 613540
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_318",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_319",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Delhi",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Delhi asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_320",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 22,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 122598,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_321",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_322",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_323",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_324",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 39,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 4.4,
+      "annual_family_income": 63248
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_325",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 7.6
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_326",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 32,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 325097
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_327",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 535856
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_328",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_329",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Kerala",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Kerala asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_330",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 180281,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_331",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_332",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_333",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_334",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 30,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 4.3,
+      "annual_family_income": 89154
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_335",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 7.8
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_336",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 36,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 211660
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_337",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 480007
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_338",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_339",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Kerala",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Kerala asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_340",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 19,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 184455,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_341",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_342",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_343",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_344",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 49,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 1.7,
+      "annual_family_income": 69099
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_345",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 14.7
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_346",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 30,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 212050
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_347",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 656321
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_348",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_349",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Delhi",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Delhi asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_350",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 23,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 110236,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_351",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_352",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_353",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_354",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 44,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 1.3,
+      "annual_family_income": 94795
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_355",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 6.3
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_356",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 41,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 233918
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_357",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 501239
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_358",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_359",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Maharashtra",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Maharashtra asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_360",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 21,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 231149,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_361",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_362",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_363",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_364",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 40,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 1.6,
+      "annual_family_income": 152901
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_365",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 9.9
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_366",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 38,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 362633
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_367",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 602303
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_368",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_369",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Kerala",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Kerala asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_370",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 20,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "urban",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 166559,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_371",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_372",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_373",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_374",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 48,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 3.4,
+      "annual_family_income": 76334
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_375",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 12.5
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_376",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 31,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 252939
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_377",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 482154
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_378",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_379",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Delhi",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Delhi asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_380",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 20,
+      "gender": "male",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 225335,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_381",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_382",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_383",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_384",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 36,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 1.3,
+      "annual_family_income": 147153
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_385",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 14.5
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_386",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 43,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 316118
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_387",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 411240
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_388",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_389",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Maharashtra",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Maharashtra asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_390",
+    "scenario": "eligible_student",
+    "profile": {
+      "age": 21,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "residence_type": "rural",
+      "occupation": "student",
+      "is_student": true,
+      "education_level": "undergraduate",
+      "education_stream": "engineering",
+      "annual_family_income": 155212,
+      "first_generation_graduate": true
+    },
+    "query": "I am an engineering student from Tamil Nadu, family income 2 lakh, first graduate.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_391",
+    "scenario": "boundary_income",
+    "profile": {
+      "age": 20,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "education_stream": "engineering",
+      "annual_family_income": 250000,
+      "first_generation_graduate": true
+    },
+    "query": "Tamil Nadu first graduate engineering student income 250000.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_392",
+    "scenario": "incomplete_missing_income",
+    "profile": {
+      "age": 21,
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "first_generation_graduate": true
+    },
+    "query": "Naan engineering student from Tamil Nadu, first graduate. Enakku scholarship available?",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "ta"
+  },
+  {
+    "id": "SYN_393",
+    "scenario": "age_threshold",
+    "profile": {
+      "date_of_birth": "2008-12-23",
+      "state": "Tamil Nadu",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "First graduate student from Tamil Nadu seeking stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_394",
+    "scenario": "eligible_farmer",
+    "profile": {
+      "age": 41,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 2.4,
+      "annual_family_income": 136019
+    },
+    "query": "Small farmer in Tamil Nadu looking for drip irrigation subsidy.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_395",
+    "scenario": "ineligible_farmer_land",
+    "profile": {
+      "age": 42,
+      "state": "Tamil Nadu",
+      "occupation": "farmer",
+      "owns_agricultural_land": true,
+      "land_area_acres": 11.5
+    },
+    "query": "Farmer in Tamil Nadu owning 8 acres asking about smallholder drip irrigation.",
+    "target_scheme": "DEMO_AGR_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_396",
+    "scenario": "women_entrepreneur",
+    "profile": {
+      "age": 32,
+      "gender": "female",
+      "state": "Tamil Nadu",
+      "occupation": "entrepreneur",
+      "owns_business": true,
+      "annual_family_income": 241893
+    },
+    "query": "मैं तमिलनाडु की महिला उद्यमी हूँ। मुझे व्यवसाय सहायता योजना चाहिए।",
+    "target_scheme": "DEMO_WOM_001",
+    "lang": "hi"
+  },
+  {
+    "id": "SYN_397",
+    "scenario": "exclusion_triggered",
+    "profile": {
+      "age": 35,
+      "state": "Tamil Nadu",
+      "has_bpl_card": true,
+      "annual_family_income": 551623
+    },
+    "query": "Emergency relief stipend for BPL card holder.",
+    "target_scheme": "DEMO_EXCL_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_398",
+    "scenario": "contradictory_input",
+    "profile": {
+      "age": 35,
+      "date_of_birth": "2005-01-01",
+      "state": "Tamil Nadu",
+      "is_student": true,
+      "annual_family_income": 150000,
+      "first_generation_graduate": true
+    },
+    "query": "Student scholarship eligibility check with conflicting age.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  },
+  {
+    "id": "SYN_399",
+    "scenario": "wrong_state_ineligible",
+    "profile": {
+      "age": 20,
+      "state": "Delhi",
+      "occupation": "student",
+      "is_student": true,
+      "annual_family_income": 120000,
+      "first_generation_graduate": true
+    },
+    "query": "Student from Delhi asking for Tamil Nadu first-gen stipend.",
+    "target_scheme": "DEMO_EDU_001",
+    "lang": "en"
+  }
+]

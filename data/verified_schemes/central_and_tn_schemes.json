@@ -1,0 +1,1316 @@
+[
+  {
+    "scheme_code": "CENT_PM_KISAN",
+    "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "name_ta": "பிஎம்-கிசான் சம்மான் நிதி திட்டம்",
+    "name_hi": "पीएम-किसान सम्मान निधि योजना",
+    "short_description": "Direct income support reference for eligible landholding farmer families across India.",
+    "description": "Central sector scheme providing income support to eligible landholding farmer families subject to exclusion criteria published on the official PM-KISAN portal. Always verify exact installment schedules and exclusions directly at pmkisan.gov.in.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "department": "Department of Agriculture & Farmers Welfare",
+    "target_beneficiaries": ["farmer", "rural_citizen"],
+    "categories": ["agriculture", "financial-assistance", "rural-development"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Refer to official portal (historically ₹6,000/year in three installments — verify current rules)",
+    "non_financial_benefits": ["Direct Benefit Transfer (DBT) into bank account"],
+    "eligibility_summary": "Eligible landholding farmer families subject to institutional/taxpayer exclusions. Confirm exact criteria on pmkisan.gov.in.",
+    "exclusions": ["Institutional landholders", "Income-tax payers and specified constitutional/government post holders per official guidelines"],
+    "application_procedure": ["Visit the official PM-KISAN portal", "Complete farmer registration and eKYC as required by official instructions", "Track verification status on the official portal"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://pmkisan.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "official_contact": "Check official portal helpline directory at pmkisan.gov.in",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["farmer", "agriculture", "income support", "kisan", "land"],
+    "required_documents": [
+      {"doc_type": "land_ownership", "doc_name": "Land Ownership Record (Patta/Chitta/RoR)", "is_mandatory": true, "issuing_authority": "Revenue Department"},
+      {"doc_type": "bank_passbook", "doc_name": "Bank Account Details (DBT-enabled)", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "owns_agricultural_land", "operator": "equals", "value": true, "description": "Family must own cultivable agricultural land"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_PMJAY",
+    "name": "Ayushman Bharat – PM-JAY",
+    "name_ta": "ஆயுஷ்மான் பாரத் – பிஎம்-ஜேஏஒய்",
+    "name_hi": "आयुष्मान भारत – पीएम-जेएवाई",
+    "short_description": "National health protection reference for eligible vulnerable families for secondary and tertiary hospitalization.",
+    "description": "Central health assurance scheme offering cashless hospitalization coverage at empanelled public and private hospitals for eligible families. Verify family eligibility directly on the official PM-JAY portal.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Health and Family Welfare",
+    "department": "National Health Authority (NHA)",
+    "target_beneficiaries": ["economically_disadvantaged", "rural_citizen", "senior_citizen", "daily_wage_worker"],
+    "categories": ["healthcare", "insurance", "social-security"],
+    "benefit_type": "insurance",
+    "financial_benefit_summary": "Refer to official portal (health cover up to ₹5 lakh/family/year for eligible beneficiaries — verify on pmjay.gov.in)",
+    "non_financial_benefits": ["Cashless secondary & tertiary care at empanelled hospitals"],
+    "eligibility_summary": "Eligibility determined by official SECC / state-aligned beneficiary lists on pmjay.gov.in.",
+    "exclusions": ["Verify exclusions on official NHA portal"],
+    "application_procedure": ["Visit the official PM-JAY portal", "Check beneficiary list eligibility", "Complete verification at an empanelled hospital or authorized kiosk"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://pmjay.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["health", "hospital", "insurance", "medical", "senior", "bpl"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "Priority / Family Ration Card", "is_mandatory": true, "issuing_authority": "Civil Supplies Department"},
+      {"doc_type": "residence_certificate", "doc_name": "Residence / Address Proof", "is_mandatory": false, "issuing_authority": "Revenue Department"}
+    ],
+    "rule_json": {
+      "operator": "OR",
+      "conditions": [
+        {"field": "has_bpl_card", "operator": "equals", "value": true, "description": "Household holds a priority/BPL ration card"},
+        {"field": "age", "operator": "greater_than_or_equal", "value": 70, "description": "Senior citizen aged 70+ (verify current official expansion guidelines)"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_NSP_POSTMATRIC",
+    "name": "National Scholarship Portal – Central Sector & Post-Matric Scholarships",
+    "name_ta": "தேசிய உதவித்தொகை தளம் (NSP) – மேற்படிப்பு உதவித்தொகை",
+    "name_hi": "राष्ट्रीय छात्रवृत्ति पोर्टल (NSP) – पोस्ट-मैट्रिक छात्रवृत्ति",
+    "short_description": "Unified central portal hosting multiple scholarships for eligible school and college students.",
+    "description": "The National Scholarship Portal hosts centrally sponsored and central sector scholarships with varying income ceilings, academic criteria, and deadlines. Always confirm specific sub-scheme eligibility and dates on scholarships.gov.in.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Education / Line Ministries",
+    "department": "National Scholarship Portal",
+    "target_beneficiaries": ["student"],
+    "categories": ["education", "financial-assistance"],
+    "benefit_type": "scholarship",
+    "financial_benefit_summary": "Varies by specific NSP sub-scheme — verify on scholarships.gov.in",
+    "non_financial_benefits": ["Direct scholarship disbursement via DBT"],
+    "eligibility_summary": "Enrolled Indian students meeting sub-scheme-specific academic, income, and category norms.",
+    "exclusions": ["Students receiving duplicate government scholarships for the same course (verify sub-scheme rules)"],
+    "application_procedure": ["Visit scholarships.gov.in", "Complete One-Time Registration (OTR)", "Select applicable sub-scheme and upload certificates", "Get institute verification"],
+    "application_mode": "online",
+    "official_application_url": "https://scholarships.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["student", "scholarship", "college", "engineering", "education", "post-matric"],
+    "required_documents": [
+      {"doc_type": "income_certificate", "doc_name": "Annual Family Income Certificate", "is_mandatory": true, "issuing_authority": "Revenue Department"},
+      {"doc_type": "bonafide_certificate", "doc_name": "Institution Bonafide Certificate", "is_mandatory": true, "issuing_authority": "College / School"},
+      {"doc_type": "marksheet", "doc_name": "Previous Academic Marksheet", "is_mandatory": true, "issuing_authority": "Board / University"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "is_student", "operator": "equals", "value": true, "description": "Applicant must be currently enrolled as a student"},
+        {"field": "annual_family_income", "operator": "less_than_or_equal", "value": 800000, "description": "Typical upper cap across selected NSP schemes (verify exact sub-scheme ceiling)"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_PMAY_URBAN",
+    "name": "Pradhan Mantri Awas Yojana – Urban (PMAY-U)",
+    "name_ta": "பிரதமர் வீட்டு வசதித் திட்டம் – நகர்ப்புறம் (PMAY-U)",
+    "name_hi": "प्रधानमंत्री आवास योजना – शहरी (PMAY-U)",
+    "short_description": "Central housing assistance reference for eligible urban families without a pucca house.",
+    "description": "Housing assistance programme targeting eligible urban households without a pucca house anywhere in India. Confirm active component windows and income slabs at pmaymis.gov.in.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Housing and Urban Affairs",
+    "department": "MoHUA",
+    "target_beneficiaries": ["housing_seeker", "economically_disadvantaged"],
+    "categories": ["housing", "financial-assistance", "social-security"],
+    "benefit_type": "housing",
+    "financial_benefit_summary": "Verify applicable subsidy/assistance component at pmaymis.gov.in",
+    "non_financial_benefits": ["Support for affordable housing ownership"],
+    "eligibility_summary": "Urban households not owning a pucca house and falling within specified income bands (verify latest guidelines).",
+    "exclusions": ["Households already owning a pucca house"],
+    "application_procedure": ["Visit pmaymis.gov.in", "Check active PMAY-U eligibility assessment", "Apply via authorized portal or Urban Local Body"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://pmaymis.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["housing", "urban", "house", "awas", "ews"],
+    "required_documents": [
+      {"doc_type": "income_certificate", "doc_name": "Family Income Proof", "is_mandatory": true, "issuing_authority": "Revenue Department"},
+      {"doc_type": "residence_certificate", "doc_name": "Residence Proof", "is_mandatory": true, "issuing_authority": "Revenue / Local Body"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "residence_type", "operator": "equals", "value": "urban", "description": "Urban residence required"},
+        {"field": "owns_house", "operator": "equals", "value": false, "description": "Must not already own a pucca house"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_PMAY_GRAMIN",
+    "name": "Pradhan Mantri Awas Yojana – Gramin (PMAY-G)",
+    "name_ta": "பிரதமர் வீட்டு வசதித் திட்டம் – கிராமப்புறம் (PMAY-G)",
+    "name_hi": "प्रधानमंत्री आवास योजना – ग्रामीण (PMAY-G)",
+    "short_description": "Rural housing assistance reference for eligible houseless or kutcha-house rural households.",
+    "description": "Rural housing programme aimed at supporting eligible rural families to construct durable pucca houses. Verify beneficiary selection lists with the Gram Panchayat or official portal.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Rural Development",
+    "department": "Department of Rural Development",
+    "target_beneficiaries": ["rural_citizen", "housing_seeker", "economically_disadvantaged"],
+    "categories": ["housing", "rural-development"],
+    "benefit_type": "housing",
+    "financial_benefit_summary": "Refer to official guidelines at pmayg.nic.in / myscheme.gov.in",
+    "non_financial_benefits": ["Technical support for safe rural housing construction"],
+    "eligibility_summary": "Rural households identified through official beneficiary surveys without a pucca house.",
+    "exclusions": ["Verify official exclusion criteria at pmayg.nic.in"],
+    "application_procedure": ["Consult local Gram Panchayat / Block office", "Check official PMAY-G beneficiary registry"],
+    "application_mode": "offline",
+    "official_application_url": "https://www.myscheme.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["housing", "rural", "village", "awas", "gramin"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "Ration / Priority Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"},
+      {"doc_type": "residence_certificate", "doc_name": "Rural Residence Verification", "is_mandatory": true, "issuing_authority": "Local Body"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "residence_type", "operator": "equals", "value": "rural", "description": "Rural residence required"},
+        {"field": "owns_house", "operator": "equals", "value": false, "description": "Must not already own a pucca house"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_MUDRA",
+    "name": "Pradhan Mantri MUDRA Yojana (PMMY)",
+    "name_ta": "பிரதமர் முத்ரா கடன் திட்டம் (PMMY)",
+    "name_hi": "प्रधानमंत्री मुद्रा योजना (PMMY)",
+    "short_description": "Collateral-free micro-enterprise loan reference for non-corporate, non-farm small businesses.",
+    "description": "Supports micro and small business owners (Shishu, Kishor, Tarun categories and subsequent updates) through partner banks, NBFCs, and MFIs. Confirm current limits and interest rates directly at mudra.org.in.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Finance",
+    "department": "Department of Financial Services",
+    "target_beneficiaries": ["small_business_owner", "women_entrepreneur", "entrepreneur"],
+    "categories": ["entrepreneurship", "employment", "financial-assistance"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Verify current collateral-free loan slabs at mudra.org.in",
+    "non_financial_benefits": ["Access to formal credit through partner lending institutions"],
+    "eligibility_summary": "Indian citizens with a viable non-farm small/micro business plan.",
+    "exclusions": ["Verify lender-specific credit norms"],
+    "application_procedure": ["Prepare simple business plan", "Approach partner bank/MFI or official portal", "Submit KYC and enterprise details"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.mudra.org.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["business", "loan", "msme", "entrepreneur", "women", "startup", "mudra"],
+    "required_documents": [
+      {"doc_type": "bank_passbook", "doc_name": "Bank Account Statement / Passbook", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "age", "operator": "greater_than_or_equal", "value": 18, "description": "Applicant must be at least 18 years old"},
+        {"field": "owns_business", "operator": "equals", "value": true, "description": "Must own or plan to operate a small/micro business"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_PM_VISHWAKARMA",
+    "name": "PM Vishwakarma Scheme",
+    "name_ta": "பிஎம் விஸ்வகர்மா திட்டம்",
+    "name_hi": "पीएम विश्वकर्मा योजना",
+    "short_description": "Skill training, toolkit, and credit support reference for traditional artisans and craftspeople.",
+    "description": "Supports artisans working with their hands and tools across specified traditional trades through recognition, skill upgradation, toolkit incentives, and credit assistance. Confirm listed trades on pmvishwakarma.gov.in.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Micro, Small & Medium Enterprises",
+    "department": "MoMSME",
+    "target_beneficiaries": ["daily_wage_worker", "small_business_owner", "entrepreneur"],
+    "categories": ["skill-development", "entrepreneurship", "employment"],
+    "benefit_type": "subsidy",
+    "financial_benefit_summary": "Verify toolkit incentive & credit terms on pmvishwakarma.gov.in",
+    "non_financial_benefits": ["PM Vishwakarma Certificate & skill training"],
+    "eligibility_summary": "Self-employed artisans aged 18+ working in recognized traditional trades (verify full trade list online).",
+    "application_procedure": ["Visit pmvishwakarma.gov.in or authorized CSC", "Complete registration and trade verification"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.myscheme.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["artisan", "skill", "craft", "carpenter", "tailor", "worker", "training"],
+    "required_documents": [
+      {"doc_type": "bank_passbook", "doc_name": "Bank Account Details", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "age", "operator": "greater_than_or_equal", "value": 18, "description": "Applicant must be 18 years or older"},
+        {"field": "occupation", "operator": "in", "value": ["daily_wage_worker", "artisan", "small_business_owner", "entrepreneur"], "description": "Engaged in artisan or small self-employed trade"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_PMFBY",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "name_ta": "பிரதமர் பயிர் காப்பீட்டுத் திட்டம் (PMFBY)",
+    "name_hi": "प्रधानमंत्री फसल बीमा योजना (PMFBY)",
+    "short_description": "Crop insurance reference protecting farmers against natural calamities, pests, and crop loss.",
+    "description": "Government-sponsored crop insurance scheme for farmers growing notified crops in notified areas during Kharif and Rabi seasons. Verify season cutoff dates on pmfby.gov.in.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "department": "Department of Agriculture & Farmers Welfare",
+    "target_beneficiaries": ["farmer", "rural_citizen"],
+    "categories": ["agriculture", "insurance", "environment"],
+    "benefit_type": "insurance",
+    "financial_benefit_summary": "Subsidized farmer premium rates — verify notified crops & premiums at pmfby.gov.in",
+    "non_financial_benefits": ["Risk mitigation against weather and crop failure"],
+    "eligibility_summary": "Farmers cultivating notified crops in notified areas (loanee & non-loanee).",
+    "application_procedure": ["Visit pmfby.gov.in or your lending bank/CSC before season cutoff", "Select notified crop and pay applicable farmer share"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://pmfby.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["crop", "insurance", "farmer", "agriculture", "weather", "drought"],
+    "required_documents": [
+      {"doc_type": "land_ownership", "doc_name": "Land / Sowing Record", "is_mandatory": true, "issuing_authority": "Revenue / VAO"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "occupation", "operator": "equals", "value": "farmer", "description": "Applicant must be a cultivator/farmer"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_PMJJBY",
+    "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+    "name_ta": "பிஎம் ஜீவன் ஜோதி ஆயுள் காப்பீட்டுத் திட்டம்",
+    "name_hi": "प्रधानमंत्री जीवन ज्योति बीमा योजना (PMJJBY)",
+    "short_description": "Low-cost renewable life insurance cover offered through participating banks.",
+    "description": "Renewable one-year life insurance scheme available to bank account holders in the specified age group through auto-debit. Confirm current premium and terms with your bank.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Finance",
+    "department": "Department of Financial Services",
+    "target_beneficiaries": ["economically_disadvantaged", "daily_wage_worker", "farmer", "small_business_owner"],
+    "categories": ["insurance", "social-security"],
+    "benefit_type": "insurance",
+    "financial_benefit_summary": "Verify current annual premium and ₹2 lakh cover terms with your bank",
+    "non_financial_benefits": ["Family financial protection"],
+    "eligibility_summary": "Bank account holders aged 18 to 50 years (verify renewal rules with bank).",
+    "application_procedure": ["Contact your bank branch or net-banking portal", "Submit enrollment consent form"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.myscheme.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["insurance", "life", "bank", "social security"],
+    "required_documents": [
+      {"doc_type": "bank_passbook", "doc_name": "Savings Bank Account", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "age", "operator": "between", "value": [18, 50], "description": "Enrollment age must be between 18 and 50 years"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_PMSBY",
+    "name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+    "name_ta": "பிஎம் சுரக்ஷா விபத்து காப்பீட்டுத் திட்டம்",
+    "name_hi": "प्रधानमंत्री सुरक्षा बीमा योजना (PMSBY)",
+    "short_description": "Affordable accidental death and disability insurance cover via banks.",
+    "description": "Accident insurance scheme offering coverage for accidental death and permanent disability to participating bank account holders. Verify current annual premium with your bank.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Finance",
+    "department": "Department of Financial Services",
+    "target_beneficiaries": ["daily_wage_worker", "farmer", "economically_disadvantaged"],
+    "categories": ["insurance", "social-security"],
+    "benefit_type": "insurance",
+    "financial_benefit_summary": "Verify current annual premium and accident cover terms with your bank",
+    "non_financial_benefits": ["Simple auto-renewal via bank"],
+    "eligibility_summary": "Bank account holders aged 18 to 70 years.",
+    "application_procedure": ["Enroll via bank branch or banking app"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.myscheme.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["accident", "insurance", "bank", "worker"],
+    "required_documents": [
+      {"doc_type": "bank_passbook", "doc_name": "Savings Bank Account", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "age", "operator": "between", "value": [18, 70], "description": "Applicant age must be between 18 and 70 years"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_APY",
+    "name": "Atal Pension Yojana (APY)",
+    "name_ta": "அடல் ஓய்வூதியத் திட்டம் (APY)",
+    "name_hi": "अटल पेंशन योजना (APY)",
+    "short_description": "Voluntary pension scheme for citizens focused on unorganized sector workers.",
+    "description": "Government-administered contributory pension scheme enabling subscribers to build guaranteed minimum monthly pension post age 60. Verify tax-payer exclusions and contribution charts with your bank.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Finance",
+    "department": "PFRDA",
+    "target_beneficiaries": ["daily_wage_worker", "small_business_owner", "rural_citizen"],
+    "categories": ["pension", "social-security", "senior-citizen-welfare"],
+    "benefit_type": "pension",
+    "financial_benefit_summary": "Verify contribution chart & monthly pension slabs with PFRDA / bank",
+    "non_financial_benefits": ["Long-term retirement security"],
+    "eligibility_summary": "Indian citizens aged 18 to 40 years with a savings bank account (income tax payers excluded per official rules).",
+    "application_procedure": ["Visit participating bank or post office", "Select pension slab and authorize contribution"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.myscheme.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["pension", "retirement", "unorganized", "worker", "savings"],
+    "required_documents": [
+      {"doc_type": "bank_passbook", "doc_name": "Savings Bank Account", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "age", "operator": "between", "value": [18, 40], "description": "Joining age must be between 18 and 40 years"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_NFSA_PDS",
+    "name": "National Food Security Act (NFSA) – Subsidized Foodgrains",
+    "name_ta": "தேசிய உணவுப் பாதுகாப்புச் சட்டம் – ரேஷன் உணவு தானியங்கள்",
+    "name_hi": "राष्ट्रीय खाद्य सुरक्षा अधिनियम (NFSA) – रियायती राशन",
+    "short_description": "Subsidized foodgrain entitlement reference through Fair Price Shops for priority households.",
+    "description": "Entitles eligible Priority Households and Antyodaya Anna Yojana families to subsidized foodgrains through the Public Distribution System (PDS).",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Consumer Affairs, Food & Public Distribution",
+    "department": "Department of Food & Public Distribution",
+    "target_beneficiaries": ["economically_disadvantaged", "rural_citizen", "daily_wage_worker"],
+    "categories": ["food-security", "social-security"],
+    "benefit_type": "subsidy",
+    "financial_benefit_summary": "Subsidized monthly foodgrain entitlement — check state PDS rules",
+    "non_financial_benefits": ["One Nation One Ration Card portability"],
+    "eligibility_summary": "Eligible Priority / Antyodaya ration card holders.",
+    "application_procedure": ["Apply for or verify ration card through your state civil supplies portal"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.myscheme.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["food", "ration", "pds", "rice", "wheat", "bpl"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "Priority / AAY Ration Card", "is_mandatory": true, "issuing_authority": "Civil Supplies Department"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "has_bpl_card", "operator": "equals", "value": true, "description": "Household holds a priority or BPL ration card"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_STANDUP_INDIA",
+    "name": "Stand-Up India Scheme",
+    "name_ta": "ஸ்டாண்ட்-அப் இந்தியா திட்டம்",
+    "name_hi": "स्टैंड-अप इंडिया योजना",
+    "short_description": "Bank loan facilitation for women and SC/ST greenfield entrepreneurs.",
+    "description": "Facilitates bank loans for setting up greenfield enterprises in manufacturing, services, agri-allied, or trading sectors for eligible women and SC/ST entrepreneurs. Confirm current terms at standupmitra.in.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Finance",
+    "department": "Department of Financial Services",
+    "target_beneficiaries": ["women_entrepreneur", "entrepreneur"],
+    "categories": ["entrepreneurship", "women-and-child-development", "employment"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Verify greenfield enterprise loan guidelines on standupmitra.in",
+    "non_financial_benefits": ["Handholding support via Lead District Managers"],
+    "eligibility_summary": "Women or SC/ST entrepreneurs aged 18+ establishing a greenfield enterprise.",
+    "application_procedure": ["Visit standupmitra.in or a scheduled commercial bank", "Prepare project report and submit application"],
+    "application_mode": "online",
+    "official_application_url": "https://www.myscheme.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["women", "entrepreneur", "sc", "st", "greenfield", "loan", "startup"],
+    "required_documents": [
+      {"doc_type": "community_certificate", "doc_name": "Community Certificate (if applying under SC/ST)", "is_mandatory": false, "issuing_authority": "Revenue Department"},
+      {"doc_type": "bank_passbook", "doc_name": "Bank Account Details", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "age", "operator": "greater_than_or_equal", "value": 18, "description": "Applicant must be at least 18 years old"},
+        {"field": "owns_business", "operator": "equals", "value": true, "description": "Setting up or operating an enterprise"},
+        {
+          "operator": "OR",
+          "conditions": [
+            {"field": "gender", "operator": "equals", "value": "female", "description": "Woman entrepreneur"},
+            {"field": "social_category", "operator": "in", "value": ["SC", "ST"], "description": "SC or ST entrepreneur"}
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_PMKVY",
+    "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+    "name_ta": "பிரதமர் திறன் மேம்பாட்டுத் திட்டம் (PMKVY)",
+    "name_hi": "प्रधानमंत्री कौशल विकास योजना (PMKVY)",
+    "short_description": "Short-term industry-aligned skill training and certification for youth and job seekers.",
+    "description": "Flagship skill development programme supporting short-term training, certification, and placement linkages across sectors through Skill India Digital Hub.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Skill Development and Entrepreneurship",
+    "department": "MSDE / NSDC",
+    "target_beneficiaries": ["unemployed_graduate", "student", "daily_wage_worker"],
+    "categories": ["skill-development", "employment"],
+    "benefit_type": "service",
+    "financial_benefit_summary": "Subsidized/free training & certification (verify batch availability on Skill India portal)",
+    "non_financial_benefits": ["NSQF-aligned certificate and career guidance"],
+    "eligibility_summary": "Indian youth seeking skill training and employment readiness.",
+    "application_procedure": ["Register on Skill India Digital Hub", "Find nearest accredited training center"],
+    "application_mode": "online",
+    "official_application_url": "https://www.myscheme.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["skill", "training", "youth", "unemployed", "job", "certificate"],
+    "required_documents": [
+      {"doc_type": "marksheet", "doc_name": "Latest Educational Certificate", "is_mandatory": false, "issuing_authority": "Board / University"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "age", "operator": "between", "value": [15, 45], "description": "Typical training age band 15-45 (verify batch norms)"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_PM_SURYA_GHAR",
+    "name": "PM Surya Ghar: Muft Bijli Yojana",
+    "name_ta": "பிஎம் சூர்யா கர்: இலவச மின்சாரத் திட்டம்",
+    "name_hi": "पीएम सूर्य घर: मुफ्त बिजली योजना",
+    "short_description": "Rooftop solar subsidy reference for residential households promoting clean energy.",
+    "description": "Central clean-energy programme providing subsidy support for eligible residential households installing grid-connected rooftop solar panels. Confirm subsidy slabs and approved vendors on the official portal.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of New and Renewable Energy",
+    "department": "MNRE",
+    "target_beneficiaries": ["housing_seeker", "rural_citizen", "economically_disadvantaged"],
+    "categories": ["environment", "subsidy", "housing"],
+    "benefit_type": "subsidy",
+    "financial_benefit_summary": "Verify current kW-wise rooftop solar subsidy at myscheme.gov.in",
+    "non_financial_benefits": ["Lower household electricity bills & clean energy"],
+    "eligibility_summary": "Residential households owning a home with suitable roof space and electricity connection.",
+    "application_procedure": ["Register on the national rooftop solar portal", "Select registered vendor and get DISCOM feasibility approval"],
+    "application_mode": "online",
+    "official_application_url": "https://www.myscheme.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["solar", "electricity", "environment", "clean energy", "rooftop"],
+    "required_documents": [
+      {"doc_type": "residence_certificate", "doc_name": "Ownership / Electricity Connection Proof", "is_mandatory": true, "issuing_authority": "DISCOM / Local Body"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "owns_house", "operator": "equals", "value": true, "description": "Household must own a house with roof access"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_NSAP_DISABILITY",
+    "name": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+    "name_ta": "தேசிய மாற்றுத்திறனாளிகள் ஓய்வூதியத் திட்டம் (IGNDPS)",
+    "name_hi": "इंदिरा गांधी राष्ट्रीय दिव्यांग पेंशन योजना (IGNDPS)",
+    "short_description": "Social security pension reference for eligible BPL citizens with severe or multiple disabilities.",
+    "description": "Central assistance component under NSAP providing monthly pension support (often supplemented by state governments) to eligible BPL persons with severe disability. Verify current rates with your state revenue office.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Rural Development",
+    "department": "NSAP",
+    "target_beneficiaries": ["person_with_disability", "economically_disadvantaged"],
+    "categories": ["disability-welfare", "pension", "social-security"],
+    "benefit_type": "pension",
+    "financial_benefit_summary": "Central share plus state top-up — verify current monthly amount locally",
+    "non_financial_benefits": ["Regular social security assistance"],
+    "eligibility_summary": "Adults aged 18–79 belonging to BPL households with severe/multiple disability (typically 80%+ for central share; state rules may cover lower %).",
+    "application_procedure": ["Apply via District Social Welfare / Revenue office or state e-Sevai portal"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.myscheme.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["disability", "divyang", "pension", "bpl", "udid"],
+    "required_documents": [
+      {"doc_type": "disability_certificate", "doc_name": "Disability Certificate / UDID Card", "is_mandatory": true, "issuing_authority": "Medical Board"},
+      {"doc_type": "ration_card", "doc_name": "BPL / Priority Ration Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "has_disability", "operator": "equals", "value": true, "description": "Applicant must be a person with disability"},
+        {"field": "disability_percentage", "operator": "greater_than_or_equal", "value": 80, "description": "Severe disability threshold (check state-level top-up thresholds for 40%+)"},
+        {"field": "has_bpl_card", "operator": "equals", "value": true, "description": "BPL household criterion"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_NSAP_OLDAGE",
+    "name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+    "name_ta": "தேசிய முதியோர் ஓய்வூதியத் திட்டம் (IGNOAPS)",
+    "name_hi": "इंदिरा गांधी राष्ट्रीय वृद्धावस्था पेंशन योजना (IGNOAPS)",
+    "short_description": "Monthly old-age pension reference for senior citizens from BPL households.",
+    "description": "Under NSAP, eligible senior citizens from BPL households receive monthly pension support combined with state top-ups. Verify current Tamil Nadu / state rates on the official e-District portal.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Rural Development",
+    "department": "NSAP",
+    "target_beneficiaries": ["senior_citizen", "economically_disadvantaged"],
+    "categories": ["senior-citizen-welfare", "pension", "social-security"],
+    "benefit_type": "pension",
+    "financial_benefit_summary": "Verify combined central + state monthly pension at your local revenue office",
+    "non_financial_benefits": ["Monthly DBT pension support"],
+    "eligibility_summary": "Senior citizens aged 60+ belonging to BPL households.",
+    "application_procedure": ["Apply via local Taluk/Block office or state e-District portal"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.myscheme.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["senior", "old age", "pension", "elderly", "bpl"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "BPL / Priority Ration Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"},
+      {"doc_type": "bank_passbook", "doc_name": "Bank Account Passbook", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "age", "operator": "greater_than_or_equal", "value": 60, "description": "Applicant must be 60 years or older"},
+        {"field": "has_bpl_card", "operator": "equals", "value": true, "description": "BPL household criterion"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_PMMVY",
+    "name": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+    "name_ta": "பிரதமர் மாத்ரு வந்தனா யோஜனா (PMMVY)",
+    "name_hi": "प्रधानमंत्री मातृ वंदना योजना (PMMVY)",
+    "short_description": "Maternity benefit support reference for eligible pregnant and lactating women.",
+    "description": "Conditional cash transfer scheme under Mission Shakti supporting nutrition and partial wage compensation for eligible pregnant women and lactating mothers. Verify eligibility criteria via Anganwadi/official portal.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Women and Child Development",
+    "department": "MWCD",
+    "target_beneficiaries": ["women_entrepreneur", "economically_disadvantaged"],
+    "categories": ["women-and-child-development", "healthcare", "financial-assistance"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Verify current installment amounts on official MWCD portal",
+    "non_financial_benefits": ["Encourages institutional health check-ups & nutrition"],
+    "eligibility_summary": "Eligible pregnant women and lactating mothers as per official PMMVY 2.0 guidelines.",
+    "application_procedure": ["Register at nearest Anganwadi Center / ASHA worker or PMMVY portal"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.myscheme.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["women", "maternity", "pregnant", "nutrition", "child"],
+    "required_documents": [
+      {"doc_type": "bank_passbook", "doc_name": "Mother's Bank Account", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "gender", "operator": "equals", "value": "female", "description": "Scheme applies to eligible women"},
+        {"field": "age", "operator": "greater_than_or_equal", "value": 19, "description": "Minimum age threshold per official guideline"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_SUKANYA",
+    "name": "Sukanya Samriddhi Yojana (SSY)",
+    "name_ta": "சுகன்யா சம்ரிதி யோஜனா (பெண் குழந்தைகள் சேமிப்புத் திட்டம்)",
+    "name_hi": "सुकन्या समृद्धि योजना (SSY)",
+    "short_description": "Government-backed small savings scheme for the education and future of a girl child.",
+    "description": "Long-term savings account opened by parents/legal guardians for a girl child below age 10 at India Post or authorized banks. Verify current interest rate notified quarterly by Ministry of Finance.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Finance",
+    "department": "Department of Posts / Authorized Banks",
+    "target_beneficiaries": ["student", "economically_disadvantaged"],
+    "categories": ["women-and-child-development", "education", "financial-assistance"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Government-notified quarterly interest rate — verify at post office / bank",
+    "non_financial_benefits": ["Dedicated long-term education & welfare corpus"],
+    "eligibility_summary": "Girl child below 10 years of age (account operated by parent/guardian).",
+    "application_procedure": ["Visit India Post office or authorized bank with birth certificate and guardian KYC"],
+    "application_mode": "offline",
+    "official_application_url": "https://www.myscheme.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["girl child", "savings", "education", "post office", "daughter"],
+    "required_documents": [
+      {"doc_type": "residence_certificate", "doc_name": "Guardian Address Proof & Girl Child Birth Certificate", "is_mandatory": true, "issuing_authority": "Local Body / Registrar"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "gender", "operator": "equals", "value": "female", "description": "Account must be in the name of a girl child"},
+        {"field": "age", "operator": "less_than", "value": 10, "description": "Girl child must be below 10 years old at opening"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_NRLM_SHG",
+    "name": "Deendayal Antyodaya Yojana – NRLM (Self-Help Groups)",
+    "name_ta": "தீனதயாள் அந்த்யோதயா யோஜனா – மகளிர் சுய உதவிக்குழு",
+    "name_hi": "दीनदयाल अंत्योदय योजना – राष्ट्रीय ग्रामीण आजीविका मिशन (SHG)",
+    "short_description": "Livelihood, training, and credit linkage support for rural women's Self-Help Groups.",
+    "description": "Supports rural women organized into Self-Help Groups (SHGs) with capacity building, revolving funds, and bank credit linkages. In Tamil Nadu, linked with Mahalir Thittam / Vazhndhu Kaattuvom.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Rural Development",
+    "department": "NRLM / State Rural Livelihood Mission",
+    "target_beneficiaries": ["self_help_group", "women_entrepreneur", "rural_citizen"],
+    "categories": ["rural-development", "women-and-child-development", "entrepreneurship"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "SHG revolving fund & bank credit linkage — verify through Block Mission office",
+    "non_financial_benefits": ["Livelihood training & market access"],
+    "eligibility_summary": "Rural women who are members of an active Self-Help Group.",
+    "application_procedure": ["Contact your Village Panchayat Level Federation (VLF) or Block Mission Management Unit"],
+    "application_mode": "offline",
+    "official_application_url": "https://www.myscheme.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["shg", "self help group", "women", "rural", "livelihood"],
+    "required_documents": [
+      {"doc_type": "bank_passbook", "doc_name": "SHG Group Bank Account Passbook", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "is_shg_member", "operator": "equals", "value": true, "description": "Applicant must be a member of an SHG"},
+        {"field": "residence_type", "operator": "equals", "value": "rural", "description": "Applies to rural SHGs"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_ESHARM",
+    "name": "e-Shram Unorganized Worker Registration",
+    "name_ta": "இ-ஷ்ரம் அமைப்புசாரா தொழிலாளர் பதிவு",
+    "name_hi": "ई-श्रम असंगठित श्रमिक पंजीकरण",
+    "short_description": "National database registration helping unorganized sector workers access social security benefits.",
+    "description": "Free registration platform for unorganized workers enabling portability and discovery of linked social security and welfare schemes. Register directly at eshram.gov.in.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Labour & Employment",
+    "department": "MoLE",
+    "target_beneficiaries": ["daily_wage_worker", "farmer", "small_business_owner"],
+    "categories": ["employment", "social-security"],
+    "benefit_type": "service",
+    "financial_benefit_summary": "Free registration linking eligible workers to welfare schemes (verify at eshram.gov.in)",
+    "non_financial_benefits": ["Universal Account Number (UAN) for unorganized workers"],
+    "eligibility_summary": "Unorganized workers aged 16–59 who are not EPFO/ESIC members.",
+    "application_procedure": ["Visit eshram.gov.in or authorized CSC", "Complete self-registration"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.myscheme.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["worker", "labour", "daily wage", "unorganized", "eshram"],
+    "required_documents": [
+      {"doc_type": "bank_passbook", "doc_name": "Savings Bank Account Details", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "age", "operator": "between", "value": [16, 59], "description": "Worker age must be between 16 and 59 years"},
+        {"field": "occupation", "operator": "in", "value": ["daily_wage_worker", "farmer", "small_business_owner", "artisan"], "description": "Unorganized sector occupation"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_AICTE_PRAGATI",
+    "name": "AICTE Pragati Scholarship for Girl Students (Technical Education)",
+    "name_ta": "AICTE பிரகதி பெண் மாணவிகளுக்கான தொழில்நுட்பக் கல்வி உதவித்தொகை",
+    "name_hi": "एआईसीटीई प्रगति छात्रा छात्रवृत्ति (तकनीकी शिक्षा)",
+    "short_description": "Scholarship reference for girl students pursuing AICTE-approved technical diploma or degree courses.",
+    "description": "Supports meritorious girl students admitted to first year (or lateral entry second year) of AICTE-approved degree/diploma programmes. Verify current amount and deadline on scholarships.gov.in.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Education",
+    "department": "AICTE",
+    "target_beneficiaries": ["student"],
+    "categories": ["education", "women-and-child-development"],
+    "benefit_type": "scholarship",
+    "financial_benefit_summary": "Verify annual scholarship amount & slots on scholarships.gov.in / AICTE portal",
+    "non_financial_benefits": ["Encourages women participation in STEM & engineering"],
+    "eligibility_summary": "Girl students in AICTE-approved degree/diploma institutions meeting family income cap.",
+    "application_procedure": ["Apply via National Scholarship Portal (scholarships.gov.in) during open cycle"],
+    "application_mode": "online",
+    "official_application_url": "https://scholarships.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["girl", "engineering", "technical", "scholarship", "aicte", "women", "student"],
+    "required_documents": [
+      {"doc_type": "income_certificate", "doc_name": "Annual Family Income Certificate", "is_mandatory": true, "issuing_authority": "Revenue Department"},
+      {"doc_type": "bonafide_certificate", "doc_name": "AICTE Institution Bonafide Certificate", "is_mandatory": true, "issuing_authority": "College"},
+      {"doc_type": "marksheet", "doc_name": "Qualifying Exam Marksheet", "is_mandatory": true, "issuing_authority": "Board"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "is_student", "operator": "equals", "value": true, "description": "Must be a student"},
+        {"field": "gender", "operator": "equals", "value": "female", "description": "Open to girl students"},
+        {"field": "education_stream", "operator": "in", "value": ["engineering", "diploma", "technical"], "description": "Technical degree or diploma stream"},
+        {"field": "annual_family_income", "operator": "less_than_or_equal", "value": 800000, "description": "Family income cap reference (verify current AICTE guideline)"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "CENT_AICTE_SAKSHAM",
+    "name": "AICTE Saksham Scholarship for Differently Abled Students",
+    "name_ta": "AICTE சக்ஷம் மாற்றுத்திறனாளி மாணவர் உதவித்தொகை",
+    "name_hi": "एआईसीटीई सक्षम दिव्यांग छात्र छात्रवृत्ति",
+    "short_description": "Technical education scholarship reference for students with benchmark disabilities.",
+    "description": "Supports specially-abled students pursuing AICTE-approved technical diploma or degree programmes. Confirm exact income threshold and disability norms on scholarships.gov.in.",
+    "government_level": "central",
+    "applicable_state": "All India",
+    "ministry": "Ministry of Education",
+    "department": "AICTE",
+    "target_beneficiaries": ["student", "person_with_disability"],
+    "categories": ["education", "disability-welfare"],
+    "benefit_type": "scholarship",
+    "financial_benefit_summary": "Verify annual scholarship amount on scholarships.gov.in",
+    "non_financial_benefits": ["Supports inclusive engineering & technical education"],
+    "eligibility_summary": "Students with 40%+ benchmark disability in AICTE-approved courses meeting income norm.",
+    "application_procedure": ["Apply through National Scholarship Portal (scholarships.gov.in)"],
+    "application_mode": "online",
+    "official_application_url": "https://scholarships.gov.in/",
+    "official_reference_url": "https://www.myscheme.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["disability", "student", "engineering", "scholarship", "aicte"],
+    "required_documents": [
+      {"doc_type": "disability_certificate", "doc_name": "Disability Certificate (40%+)", "is_mandatory": true, "issuing_authority": "Medical Board"},
+      {"doc_type": "income_certificate", "doc_name": "Income Certificate", "is_mandatory": true, "issuing_authority": "Revenue Department"},
+      {"doc_type": "bonafide_certificate", "doc_name": "College Bonafide Certificate", "is_mandatory": true, "issuing_authority": "College"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "is_student", "operator": "equals", "value": true, "description": "Must be enrolled as a student"},
+        {"field": "has_disability", "operator": "equals", "value": true, "description": "Person with benchmark disability"},
+        {"field": "disability_percentage", "operator": "greater_than_or_equal", "value": 40, "description": "Disability percentage >= 40%"},
+        {"field": "annual_family_income", "operator": "less_than_or_equal", "value": 800000, "description": "Family income cap reference (verify current guideline)"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_FIRST_GRADUATE",
+    "name": "Tamil Nadu First-Generation Graduate Tuition Fee Concession",
+    "name_ta": "தமிழ்நாடு முதல் பட்டதாரி கல்விக்கட்டண சலுகை",
+    "name_hi": "तमिलनाडु प्रथम पीढ़ी स्नातक शिक्षण शुल्क छूट",
+    "short_description": "Tuition fee concession reference for eligible Tamil Nadu students who are the first graduate in their family.",
+    "description": "State government educational support providing tuition fee concession for eligible first-generation graduates admitted through authorized counselling into professional courses such as engineering. Verify current counselling rules and eligible colleges at tn.gov.in / tneaonline.org.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "Higher Education Department",
+    "target_beneficiaries": ["student"],
+    "categories": ["education", "financial-assistance"],
+    "benefit_type": "scholarship",
+    "financial_benefit_summary": "Tuition fee concession per official counselling norms (verify current G.O. at tn.gov.in)",
+    "non_financial_benefits": ["Reduces higher-education financial barrier for first-gen learners"],
+    "eligibility_summary": "Tamil Nadu resident students who are the first graduate in their family admitted to eligible courses.",
+    "exclusions": ["Verify sibling/prior-degree exclusions on the official e-Sevai / DOTE guideline"],
+    "application_procedure": ["Obtain First Graduate Certificate via TN e-District / e-Sevai portal", "Submit during official counselling / college admission"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.tnedistrict.tn.gov.in/",
+    "official_reference_url": "https://www.tn.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "first graduate", "engineering", "college", "tuition", "student"],
+    "required_documents": [
+      {"doc_type": "first_graduate_certificate", "doc_name": "First Graduate Certificate", "is_mandatory": true, "issuing_authority": "Tahsildar (TN e-District)"},
+      {"doc_type": "residence_certificate", "doc_name": "TN Nativity / Residence Certificate", "is_mandatory": true, "issuing_authority": "Revenue Department"},
+      {"doc_type": "bonafide_certificate", "doc_name": "Bonafide / Allotment Letter", "is_mandatory": true, "issuing_authority": "DOTE / College"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Applicant must be a Tamil Nadu resident"},
+        {"field": "is_student", "operator": "equals", "value": true, "description": "Currently enrolled / admitted student"},
+        {"field": "first_generation_graduate", "operator": "equals", "value": true, "description": "Must be the first graduate in the family"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_PUDHUMAI_PENN",
+    "name": "Moovalur Ramamirtham Ammaiyar Pudhumai Penn Scheme",
+    "name_ta": "மூவலூர் ராமாமிர்தம் அம்மையார் புதுமைப் பெண் திட்டம்",
+    "name_hi": "पुदुमै पेन्न योजना (तमिलनाडु)",
+    "short_description": "Monthly higher-education assistance reference for girl students in Tamil Nadu who studied Classes 6–12 in government schools.",
+    "description": "Tamil Nadu state initiative supporting higher education of girl students from government schools through direct monthly assistance. Verify latest updates (including government-aided school extensions if applicable) on official TN portals.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "Social Welfare & Women Empowerment Department",
+    "target_beneficiaries": ["student"],
+    "categories": ["education", "women-and-child-development", "financial-assistance"],
+    "benefit_type": "scholarship",
+    "financial_benefit_summary": "Verify official monthly higher-education assistance details at tn.gov.in",
+    "non_financial_benefits": ["Supports college retention of female students"],
+    "eligibility_summary": "Girl students enrolled in eligible higher education courses in Tamil Nadu meeting specified school-study criteria (verify on official portal).",
+    "application_procedure": ["Apply through your college nodal officer on the official Tamil Nadu higher-education portal"],
+    "application_mode": "online",
+    "official_application_url": "https://www.tn.gov.in/",
+    "official_reference_url": "https://www.tn.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "girl", "student", "college", "pudhumai penn", "women"],
+    "required_documents": [
+      {"doc_type": "bonafide_certificate", "doc_name": "College Bonafide Certificate", "is_mandatory": true, "issuing_authority": "College"},
+      {"doc_type": "marksheet", "doc_name": "10th / 12th School Study Certificate", "is_mandatory": true, "issuing_authority": "School Education Dept"},
+      {"doc_type": "bank_passbook", "doc_name": "Student Bank Account", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Tamil Nadu resident"},
+        {"field": "gender", "operator": "equals", "value": "female", "description": "Girl / female student"},
+        {"field": "is_student", "operator": "equals", "value": true, "description": "Enrolled in higher education"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_TAMIL_PUDHALVAN",
+    "name": "Tamil Pudhalvan Scheme",
+    "name_ta": "தமிழ் புதல்வன் திட்டம்",
+    "name_hi": "तमिल पुधल्वन योजना (तमिलनाडु)",
+    "short_description": "Higher-education support reference for eligible male students in Tamil Nadu who studied in government/aided schools.",
+    "description": "Tamil Nadu initiative aimed at supporting eligible male students pursuing higher education after schooling in government (and eligible Tamil-medium aided) schools. Verify current eligibility criteria on official TN portals.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "Social Welfare / Higher Education Department",
+    "target_beneficiaries": ["student"],
+    "categories": ["education", "financial-assistance"],
+    "benefit_type": "scholarship",
+    "financial_benefit_summary": "Verify official monthly assistance details at tn.gov.in",
+    "non_financial_benefits": ["Supports books, stationery, and higher-education continuity"],
+    "eligibility_summary": "Eligible male students pursuing UG/diploma/ITI in Tamil Nadu meeting official school-study rules.",
+    "application_procedure": ["Verify eligibility through your college nodal officer on the official TN portal"],
+    "application_mode": "online",
+    "official_application_url": "https://www.tn.gov.in/",
+    "official_reference_url": "https://www.tn.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "boys", "student", "college", "tamil pudhalvan", "education"],
+    "required_documents": [
+      {"doc_type": "bonafide_certificate", "doc_name": "College Bonafide Certificate", "is_mandatory": true, "issuing_authority": "College"},
+      {"doc_type": "marksheet", "doc_name": "School Study Verification", "is_mandatory": true, "issuing_authority": "School"},
+      {"doc_type": "bank_passbook", "doc_name": "Student Bank Account", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Tamil Nadu resident"},
+        {"field": "gender", "operator": "equals", "value": "male", "description": "Male student"},
+        {"field": "is_student", "operator": "equals", "value": true, "description": "Enrolled in higher education"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_CMCHIS",
+    "name": "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS – TN)",
+    "name_ta": "முதலமைச்சரின் விரிவான மருத்துவக் காப்பீட்டுத் திட்டம் (CMCHIS)",
+    "name_hi": "मुख्यमंत्री व्यापक स्वास्थ्य बीमा योजना (तमिलनाडु)",
+    "short_description": "State health insurance reference providing cashless hospitalization for eligible Tamil Nadu families.",
+    "description": "Tamil Nadu's flagship family health protection scheme covering specified medical and surgical procedures at empanelled hospitals. Verify current income cap and procedures at cmchistn.com / tn.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "Health & Family Welfare Department",
+    "target_beneficiaries": ["economically_disadvantaged", "rural_citizen", "senior_citizen", "daily_wage_worker"],
+    "categories": ["healthcare", "insurance"],
+    "benefit_type": "insurance",
+    "financial_benefit_summary": "Verify current annual family floater coverage on the official CMCHIS portal",
+    "non_financial_benefits": ["Cashless treatment at empanelled hospitals across Tamil Nadu"],
+    "eligibility_summary": "Tamil Nadu families below the notified annual income limit (verify current threshold on official portal).",
+    "application_procedure": ["Obtain income certificate from VAO/e-Sevai", "Enroll at designated District Collectorate CMCHIS kiosk"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.tn.gov.in/",
+    "official_reference_url": "https://www.tn.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "health", "insurance", "hospital", "cmchis", "medical"],
+    "required_documents": [
+      {"doc_type": "income_certificate", "doc_name": "Income Certificate", "is_mandatory": true, "issuing_authority": "Revenue Department (VAO/Tahsildar)"},
+      {"doc_type": "ration_card", "doc_name": "TN Smart Family Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Tamil Nadu family"},
+        {"field": "annual_family_income", "operator": "less_than_or_equal", "value": 120000, "description": "Verify current notified CMCHIS income threshold on official portal"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_KALAIGNAR_MAGALIR",
+    "name": "Kalaignar Magalir Urimai Thittam (Reference)",
+    "name_ta": "கலைஞர் மகளிர் உரிமைத் திட்டம்",
+    "name_hi": "कलैगनार मगलिर उरिमै थिट्टम (तमिलनाडु)",
+    "short_description": "Monthly basic income assistance reference for eligible women heads of households in Tamil Nadu.",
+    "description": "Tamil Nadu state welfare initiative recognizing unpaid household labour of women heads of families through monthly DBT assistance. Always verify active enrollment windows and exclusions on official TN government portals.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "Special Programme Implementation / Revenue Department",
+    "target_beneficiaries": ["women_entrepreneur", "economically_disadvantaged"],
+    "categories": ["women-and-child-development", "financial-assistance", "social-security"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Verify official monthly benefit & enrollment schedule at tn.gov.in",
+    "non_financial_benefits": ["Direct financial empowerment for women heads of households"],
+    "eligibility_summary": "Eligible Tamil Nadu women aged 21+ meeting notified income, electricity, and land exclusions (verify exact rules on tn.gov.in).",
+    "exclusions": ["Verify taxpayer, vehicle, electricity & government-employee exclusions on official portal"],
+    "application_procedure": ["Watch for official registration camps / e-Sevai updates announced by Government of Tamil Nadu"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.tn.gov.in/",
+    "official_reference_url": "https://www.tn.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "women", "monthly", "household", "magalir"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "TN Smart Family Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"},
+      {"doc_type": "bank_passbook", "doc_name": "Bank Account Details", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Tamil Nadu resident"},
+        {"field": "gender", "operator": "equals", "value": "female", "description": "Woman head of household"},
+        {"field": "age", "operator": "greater_than_or_equal", "value": 21, "description": "Minimum age 21 years"},
+        {"field": "annual_family_income", "operator": "less_than", "value": 250000, "description": "Reference income limit — verify latest official G.O."}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_NAAN_MUDHALVAN",
+    "name": "Naan Mudhalvan Skill & Career Platform (TN)",
+    "name_ta": "நான் முதல்வன் திறன் மற்றும் வேலைவாய்ப்பு திட்டம்",
+    "name_hi": "नान मुधलवन कौशल मंच (तमिलनाडु)",
+    "short_description": "Tamil Nadu's flagship student skilling, competitive exam guidance, and employability platform.",
+    "description": "Provides industry-relevant skill courses, language training, coding/technical upskilling, and career guidance to college and school students in Tamil Nadu.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "TN Skill Development Corporation (TNSDC)",
+    "target_beneficiaries": ["student", "unemployed_graduate"],
+    "categories": ["skill-development", "education", "employment"],
+    "benefit_type": "service",
+    "financial_benefit_summary": "Subsidized/free skill courses & exam guidance (verify on official portal)",
+    "non_financial_benefits": ["Industry certifications, internships & placement support"],
+    "eligibility_summary": "Students enrolled in Tamil Nadu schools, arts/science, polytechnic, or engineering colleges.",
+    "application_procedure": ["Log in through college institutional credentials on the official Naan Mudhalvan portal"],
+    "application_mode": "online",
+    "official_application_url": "https://www.tn.gov.in/",
+    "official_reference_url": "https://www.tn.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "skill", "student", "engineering", "college", "placement", "career"],
+    "required_documents": [
+      {"doc_type": "bonafide_certificate", "doc_name": "College / Student ID", "is_mandatory": true, "issuing_authority": "Institution"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Tamil Nadu student"},
+        {"field": "is_student", "operator": "equals", "value": true, "description": "Enrolled in an educational institution"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_BC_MBC_SCHOLARSHIP",
+    "name": "Tamil Nadu BC / MBC / DNC Post-Matric Scholarship",
+    "name_ta": "தமிழ்நாடு BC / MBC / DNC மேற்படிப்பு உதவித்தொகை",
+    "name_hi": "तमिलनाडु BC / MBC / DNC पोस्ट-मैट्रिक छात्रवृत्ति",
+    "short_description": "State post-matric scholarship reference for eligible BC, MBC, and DNC students in Tamil Nadu.",
+    "description": "Supports eligible Backward Classes, Most Backward Classes, and Denotified Communities students pursuing higher education in Tamil Nadu. Verify current income cap and portal procedures with your college scholarship cell.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "BC, MBC & Minorities Welfare Department",
+    "target_beneficiaries": ["student"],
+    "categories": ["education", "financial-assistance"],
+    "benefit_type": "scholarship",
+    "financial_benefit_summary": "Fee reimbursement / maintenance allowance — verify official G.O. at tn.gov.in",
+    "non_financial_benefits": ["Direct academic financial assistance"],
+    "eligibility_summary": "Tamil Nadu students from BC/MBC/DNC categories meeting official annual income ceiling.",
+    "application_procedure": ["Submit application through college scholarship officer with community and income certificates"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.tn.gov.in/",
+    "official_reference_url": "https://www.tn.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "bc", "mbc", "dnc", "scholarship", "student", "college"],
+    "required_documents": [
+      {"doc_type": "community_certificate", "doc_name": "Community Certificate (BC/MBC/DNC)", "is_mandatory": true, "issuing_authority": "Revenue Dept (TN e-District)"},
+      {"doc_type": "income_certificate", "doc_name": "Income Certificate", "is_mandatory": true, "issuing_authority": "Revenue Dept"},
+      {"doc_type": "bonafide_certificate", "doc_name": "College Bonafide Certificate", "is_mandatory": true, "issuing_authority": "College"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Tamil Nadu resident"},
+        {"field": "is_student", "operator": "equals", "value": true, "description": "Enrolled student"},
+        {"field": "social_category", "operator": "in", "value": ["BC", "MBC", "OBC"], "description": "BC / MBC / DNC category (with consent)"},
+        {"field": "annual_family_income", "operator": "less_than_or_equal", "value": 250000, "description": "Verify current notified income ceiling"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_SC_ST_POSTMATRIC",
+    "name": "Tamil Nadu SC / ST Post-Matric Scholarship",
+    "name_ta": "தமிழ்நாடு ஆதிதிராவிடர் / பழங்குடியினர் மேற்படிப்பு உதவித்தொகை",
+    "name_hi": "तमिलनाडु SC / ST पोस्ट-मैट्रिक छात्रवृत्ति",
+    "short_description": "Post-matric scholarship reference for eligible SC and ST students in Tamil Nadu.",
+    "description": "Financial support covering eligible tuition and maintenance allowances for SC/ST students pursuing higher education. Verify current rules on Tamil Nadu UMIS / Adi Dravidar Welfare portal.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "Adi Dravidar and Tribal Welfare Department",
+    "target_beneficiaries": ["student"],
+    "categories": ["education", "financial-assistance"],
+    "benefit_type": "scholarship",
+    "financial_benefit_summary": "Verify current maintenance & tuition coverage on official TN portal",
+    "non_financial_benefits": ["Supports higher education completion"],
+    "eligibility_summary": "Tamil Nadu SC/ST students meeting notified income limit.",
+    "application_procedure": ["Apply through your institution's scholarship cell / official TN portal"],
+    "application_mode": "online",
+    "official_application_url": "https://www.tn.gov.in/",
+    "official_reference_url": "https://www.tn.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "sc", "st", "scholarship", "student", "post matric"],
+    "required_documents": [
+      {"doc_type": "community_certificate", "doc_name": "Community Certificate (SC/ST)", "is_mandatory": true, "issuing_authority": "Revenue Dept"},
+      {"doc_type": "income_certificate", "doc_name": "Income Certificate", "is_mandatory": true, "issuing_authority": "Revenue Dept"},
+      {"doc_type": "bonafide_certificate", "doc_name": "College Bonafide Certificate", "is_mandatory": true, "issuing_authority": "College"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Tamil Nadu resident"},
+        {"field": "is_student", "operator": "equals", "value": true, "description": "Enrolled student"},
+        {"field": "social_category", "operator": "in", "value": ["SC", "ST"], "description": "SC or ST category (with consent)"},
+        {"field": "annual_family_income", "operator": "less_than_or_equal", "value": 250000, "description": "Verify current notified income ceiling"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_OAP_STATE",
+    "name": "Tamil Nadu Old Age Pension Scheme (OAP)",
+    "name_ta": "தமிழ்நாடு முதியோர் ஓய்வூதியத் திட்டம்",
+    "name_hi": "तमिलनाडु वृद्धावस्था पेंशन योजना",
+    "short_description": "Monthly social security pension reference for destitute senior citizens in Tamil Nadu.",
+    "description": "State-administered monthly pension assistance via TN e-District / Taluk Revenue Office for eligible senior citizens aged 60 and above. Verify current monthly payout at tnedistrict.tn.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "Revenue & Disaster Management Department",
+    "target_beneficiaries": ["senior_citizen", "economically_disadvantaged"],
+    "categories": ["senior-citizen-welfare", "pension", "social-security"],
+    "benefit_type": "pension",
+    "financial_benefit_summary": "Verify current monthly pension amount on TN e-District portal",
+    "non_financial_benefits": ["Direct bank transfer & priority support"],
+    "eligibility_summary": "Tamil Nadu resident aged 60+ meeting destitute/income criteria.",
+    "application_procedure": ["Apply online via TN e-District / e-Sevai center (tnedistrict.tn.gov.in)"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.tnedistrict.tn.gov.in/",
+    "official_reference_url": "https://www.tn.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "senior", "pension", "old age", "e-sevai"],
+    "required_documents": [
+      {"doc_type": "residence_certificate", "doc_name": "Age & Residence Proof", "is_mandatory": true, "issuing_authority": "Revenue Dept"},
+      {"doc_type": "ration_card", "doc_name": "TN Smart Family Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Tamil Nadu resident"},
+        {"field": "age", "operator": "greater_than_or_equal", "value": 60, "description": "60 years or older"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_UZHAVAR_PADHUKAPPU",
+    "name": "Chief Minister's Uzhavar Pathukappu Thittam (TN Farmer Security)",
+    "name_ta": "முதலமைச்சரின் உழவர் பாதுகாப்புத் திட்டம்",
+    "name_hi": "मुख्यमंत्री उझवर सुरक्षा योजना (तमिलनाडु)",
+    "short_description": "Comprehensive social security reference for small and marginal farmers and agricultural labourers in Tamil Nadu.",
+    "description": "Offers education assistance for farmers' children, marriage, accident/medical, and old-age support to registered small/marginal farmer and agricultural labourer families in Tamil Nadu.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "Revenue & Agriculture Department",
+    "target_beneficiaries": ["farmer", "daily_wage_worker", "rural_citizen"],
+    "categories": ["agriculture", "social-security", "insurance"],
+    "benefit_type": "financial",
+    "financial_benefit_summary": "Multiple family welfare benefits — verify current schedules at tnedistrict.tn.gov.in",
+    "non_financial_benefits": ["Integrated welfare card for farmer households"],
+    "eligibility_summary": "Small/marginal farmers and agricultural workers residing in Tamil Nadu aged 18–65.",
+    "application_procedure": ["Apply through Village Administrative Officer (VAO) / Taluk office / e-Sevai"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.tnedistrict.tn.gov.in/",
+    "official_reference_url": "https://www.tn.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "farmer", "uzhavar", "agriculture", "welfare"],
+    "required_documents": [
+      {"doc_type": "land_ownership", "doc_name": "Patta / Chitta / Agricultural Worker Proof", "is_mandatory": true, "issuing_authority": "VAO / Revenue Dept"},
+      {"doc_type": "ration_card", "doc_name": "TN Smart Family Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Tamil Nadu resident"},
+        {"field": "age", "operator": "between", "value": [18, 65], "description": "Age between 18 and 65 years"},
+        {"field": "occupation", "operator": "in", "value": ["farmer", "daily_wage_worker"], "description": "Small/marginal farmer or agricultural labourer"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_KALAIGNAR_KANAVU_ILLAM",
+    "name": "Kalaignar Kanavu Illam (Rural Housing Reference)",
+    "name_ta": "கலைஞர் கனவு இல்லம் (கிராமப்புற வீட்டு வசதித் திட்டம்)",
+    "name_hi": "कलैगनार कनवु इल्लम (तमिलनाडु ग्रामीण आवास)",
+    "short_description": "Tamil Nadu rural housing reference aimed at replacing huts with durable pucca houses.",
+    "description": "State rural housing initiative supporting eligible rural households living in huts/kutcha houses to construct safe pucca dwellings. Confirm Gram Sabha selection and funding details on tn.gov.in.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "Rural Development and Panchayat Raj Department",
+    "target_beneficiaries": ["rural_citizen", "housing_seeker", "economically_disadvantaged"],
+    "categories": ["housing", "rural-development"],
+    "benefit_type": "housing",
+    "financial_benefit_summary": "Verify current unit cost assistance through Block Development Office / tn.gov.in",
+    "non_financial_benefits": ["Safe permanent rural housing"],
+    "eligibility_summary": "Rural Tamil Nadu residents without a pucca house selected through official survey/Gram Sabha.",
+    "application_procedure": ["Contact your Village Panchayat / Block Development Officer (BDO)"],
+    "application_mode": "offline",
+    "official_application_url": "https://www.tn.gov.in/",
+    "official_reference_url": "https://www.tn.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "housing", "rural", "village", "pucca house"],
+    "required_documents": [
+      {"doc_type": "ration_card", "doc_name": "TN Smart Family Card", "is_mandatory": true, "issuing_authority": "Civil Supplies"},
+      {"doc_type": "residence_certificate", "doc_name": "Land / Site Ownership Proof", "is_mandatory": true, "issuing_authority": "Revenue Dept"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Tamil Nadu resident"},
+        {"field": "residence_type", "operator": "equals", "value": "rural", "description": "Rural area resident"},
+        {"field": "owns_house", "operator": "equals", "value": false, "description": "Must not own a pucca house"}
+      ]
+    }
+  },
+  {
+    "scheme_code": "TN_DISABILITY_ALLOWANCE",
+    "name": "Tamil Nadu Differently Abled Maintenance Allowance",
+    "name_ta": "தமிழ்நாடு மாற்றுத்திறனாளிகள் பராமரிப்பு உதவித்தொகை",
+    "name_hi": "तमिलनाडु दिव्यांग भरण-पोषण भत्ता",
+    "short_description": "Monthly maintenance assistance reference for eligible persons with disabilities in Tamil Nadu.",
+    "description": "State welfare assistance supporting persons with specified benchmark disabilities (such as severe locomotor, intellectual, muscular dystrophy, or multiple disabilities) registered with the District Differently Abled Welfare Office.",
+    "government_level": "state",
+    "applicable_state": "Tamil Nadu",
+    "ministry": "Government of Tamil Nadu",
+    "department": "Welfare of Differently Abled Persons Department",
+    "target_beneficiaries": ["person_with_disability"],
+    "categories": ["disability-welfare", "social-security", "financial-assistance"],
+    "benefit_type": "pension",
+    "financial_benefit_summary": "Verify current monthly allowance rate at District Welfare Office / tn.gov.in",
+    "non_financial_benefits": ["Assistive devices & travel concessions where applicable"],
+    "eligibility_summary": "Tamil Nadu residents holding a valid Differently Abled National ID / UDID card meeting category criteria.",
+    "application_procedure": ["Apply via TN e-District / District Differently Abled Welfare Office"],
+    "application_mode": "hybrid",
+    "official_application_url": "https://www.tnedistrict.tn.gov.in/",
+    "official_reference_url": "https://www.tn.gov.in/",
+    "status": "active",
+    "verification_status": "reference_unverified",
+    "is_demo": false,
+    "tags": ["tamil nadu", "disability", "udid", "allowance", "pension"],
+    "required_documents": [
+      {"doc_type": "disability_certificate", "doc_name": "TN Disability ID / UDID Card", "is_mandatory": true, "issuing_authority": "Medical Board / Welfare Dept"},
+      {"doc_type": "bank_passbook", "doc_name": "Bank Account Passbook", "is_mandatory": true, "issuing_authority": "Bank"}
+    ],
+    "rule_json": {
+      "operator": "AND",
+      "conditions": [
+        {"field": "state", "operator": "equals", "value": "Tamil Nadu", "description": "Tamil Nadu resident"},
+        {"field": "has_disability", "operator": "equals", "value": true, "description": "Person with disability"},
+        {"field": "disability_percentage", "operator": "greater_than_or_equal", "value": 40, "description": "Benchmark disability >= 40%"}
+      ]
+    }
+  }
+]
